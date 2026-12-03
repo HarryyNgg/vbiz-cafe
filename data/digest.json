@@ -1,79 +1,54 @@
 {
- "tieu_diem": "Vbiz hôm nay chấn động với thông tin phim 'Running Man Vietnam 2026: Về nhà' đột ngột rút rạp sau khi thu về gần 10 tỷ đồng. Bên cạnh đó, làng giải trí Việt cũng phải nói lời tiễn biệt đầy xúc động với nhà thơ Lê Giang - tác giả lời bài hát 'Bài ca Đất phương Nam'.",
+ "tieu_diem": "Vbiz hôm nay rộn ràng với loạt tin tức đáng chú ý từ tình cảm, đời tư đến các lùm xùm xung quanh nghệ sĩ. Trong đó, phản ứng của Sở VH-TT TP.HCM về ồn ào của Cody Nam Võ và thông tin đời tư của các sao Việt đang là tâm điểm bàn tán của cư dân mạng. Mời các bạn cùng điểm qua những tin tức nóng hổi nhất tại quán cà phê showbiz sáng nay.",
  "tin_chinh": [
   {
-   "tieu_de": "Phim có Trấn Thành, Lan Ngọc đột ngột rút rạp",
-   "vi_sao": "Bộ phim 'Running Man Vietnam 2026: Về nhà' bất ngờ rời rạp sau ngày 2/12 với doanh thu gần 10 tỷ đồng.",
-   "link": "https://znews.vn/phim-co-tran-thanh-lan-ngoc-dot-ngot-rut-rap-post1700613.html",
-   "nguon": "Znews",
-   "anh": "https://photo.znews.vn/w660/Uploaded/wpdhnwhnw/2026_12_02/lannn_1.jpg"
+   "tieu_de": "Sở VH-TT TP.HCM phản hồi về ồn ào của Cody Nam Võ",
+   "vi_sao": "Cơ quan chức năng chính thức lên tiếng trước những tranh cãi xoay quanh giá vé fanmeeting và thái độ của nam ca sĩ.",
+   "link": "https://kenh14.vn/so-vh-tt-tphcm-phan-hoi-ve-on-ao-cua-cody-nam-vo-215261203103511122.chn",
+   "nguon": "Kenh14",
+   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/3/avatar1796268812975-1796268813529591835779.jpg"
   },
   {
-   "tieu_de": "Nhà thơ Lê Giang 'Bài ca đất phương Nam' qua đời",
-   "vi_sao": "Tác giả lời bài hát nổi tiếng ra đi ở tuổi 96 để lại nhiều tiếc thương cho khán giả và giới nghệ sĩ.",
-   "link": "https://vietnamnet.vn/nha-tho-le-giang-bai-ca-dat-phuong-nam-qua-doi-2581020.html",
+   "tieu_de": "MC Huyền Trang VTV và cầu thủ Đức Huy đếm ngược tới ngày trọng đại",
+   "vi_sao": "Cặp đôi chia sẻ bộ ảnh cưới mang chủ đề bố mẹ bỉm sữa ngọt ngào, nhận được nhiều lời chúc phúc.",
+   "link": "https://vietnamnet.vn/mc-huyen-trang-vtv-va-cau-thu-duc-huy-dem-nguoc-toi-ngay-trong-dai-2581412.html",
    "nguon": "Vietnamnet",
-   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/2/nha-tho-le-giang-bai-ca-dat-phuong-nam-qua-doi-1402.jpg?width=0&s=ujehtBMZ5-vBoHRslW-myw"
+   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/3/hinh-anh-8-1802.jpeg?width=0&s=HA3iQAtzCAmLgYAMZSzzfQ"
   },
   {
-   "tieu_de": "Chi Pu nhận giải Ca sĩ được yêu thích của năm tại Weibo Gala",
-   "vi_sao": "Chi Pu tỏa sáng rực rỡ và được xướng tên ở hạng mục quan trọng tại sự kiện quốc tế.",
-   "link": "https://tuoitre.vn/chi-pu-nhan-giai-ca-si-duoc-yeu-thich-cua-nam-tai-weibo-gala-10026112820483656.htm",
-   "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/28/img4646-17958735685251314918524-47-0-1071-1638-crop-179587456983619298803.jpg"
+   "tieu_de": "Viện trưởng Khánh Thi được chồng quỳ gối tặng quà, ảnh hiếm của NSND Quốc Khánh",
+   "vi_sao": "Khoản khoảnh khắc ngọt ngào của Phan Hiển dành cho vợ cùng sự xuất hiện hiếm hoi của NSND Quốc Khánh thu hút sự chú ý.",
+   "link": "https://vietnamnet.vn/sao-viet-3-12-2026-khanh-thi-duoc-tang-qua-anh-hiem-quoc-khanh-2581461.html",
+   "nguon": "Vietnamnet",
+   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/3/vien-truong-khanh-thi-duoc-chong-quy-goi-tang-qua-anh-hiem-cua-nsnd-quoc-khanh-2405.jpg?width=0&s=OhZ3O4hnWdcnfrTemQ2ABg"
   },
   {
-   "tieu_de": "Negav vắng mặt tại đại nhạc hội Say Hi 2027",
-   "vi_sao": "Rapper Negav chính thức không tham gia biểu diễn trong chương trình quy tụ 27 nghệ sĩ sắp tới.",
-   "link": "https://tuoitre.vn/negav-vang-mat-tai-dai-nhac-hoi-say-hi-2027-10026120118484152.htm",
-   "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/1/93363089510971112133528114196305124021354825n-1796125205484750552677-188-154-768-1082-crop-1796125524303996865236-18-85-490-841-crop-1796127689502308715713.jpg"
-  },
-  {
-   "tieu_de": "Thiều Bảo Trâm mở rộng 'Tạnh mưa' cùng Hoàng Dũng, Vương Bình",
-   "vi_sao": "Màn kết hợp mới mang đến góc nhìn đầy thú vị về chuyện tình yêu sau chia tay.",
-   "link": "https://thanhnien.vn/thieu-bao-tram-mo-rong-tanh-mua-cung-hoang-dung-vuong-binh-185261202111837564.htm",
-   "nguon": "Thanh Niên",
-   "anh": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/2/batchhoang-dung-tbt-2-1796184865224334519475-83-0-1333-2000-crop-17961850236271499996710.jpg"
-  },
-  {
-   "tieu_de": "MC Anh Tuấn biểu diễn trong concert Bức Tường",
-   "vi_sao": "Màn tái ngộ sau 9 năm khi MC Anh Tuấn trực tiếp chơi cello cùng ban nhạc rock gạo cội.",
-   "link": "https://vnexpress.net/mc-anh-tuan-bieu-dien-trong-concert-buc-tuong-5149589.html",
-   "nguon": "VnExpress",
-   "anh": "https://i1-giaitri.vnecdn.net/2026/11/27/mc-anh-tuan-1795756347-1129-1795756446.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VHnVqxBbRrqGMYhdaetWAA"
+   "tieu_de": "Á hậu Quốc tế Khánh Như lần đầu tiết lộ chuyện tình yêu với nam vương Tuấn Ngọc",
+   "vi_sao": "Người đẹp lần đầu trải lòng về hành trình thi đấu và chuyện tình cảm cá nhân trước công chúng.",
+   "link": "https://vietnamnet.vn/a-hau-quoc-te-khanh-nhu-lan-dau-tiet-lo-chuyen-tinh-yeu-voi-nam-vuong-tuan-ngoc-2581488.html",
+   "nguon": "Vietnamnet",
+   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/3/a-hau-quoc-te-khanh-nhu-lan-dau-tiet-lo-chuyen-tinh-yeu-voi-nam-vuong-tuan-ngoc-2565.gif?width=0&s=5jw9jZNI4LXoO3B3xPenug"
   }
  ],
  "dang_hot": [
   {
-   "ten": "Trấn Thành",
-   "vi_sao": "Phim có sự góp mặt rút rạp đột ngột và khoảnh khắc đoán danh tính ca sĩ mặt nạ gây chú ý."
+   "ten": "Cody Nam Võ",
+   "vi_sao": "Vướng tranh cãi về giá vé fanmeeting và thái độ, nhận phản hồi từ Sở VH-TT TP.HCM."
   },
   {
-   "ten": "Chi Pu",
-   "vi_sao": "Thắng giải Ca sĩ được yêu thích của năm tại Weibo Gala."
+   "ten": "Khánh Thi - Phan Hiển",
+   "vi_sao": "Gây sốt với khoảnh khắc Phan Hiển quỳ gối tặng huy chương và quà cho vợ."
   },
   {
-   "ten": "Negav",
-   "vi_sao": "Thông tin vắng mặt tại đại nhạc hội Say Hi 2027 được quan tâm."
+   "ten": "Hữu Vi",
+   "vi_sao": "Chia sẻ loạt ảnh cưới lãng mạn giữa mây trời Tà Xùa."
   },
   {
-   "ten": "Khánh Vân",
-   "vi_sao": "Chia sẻ loạt khoảnh khắc dễ thương về con trai riêng của chồng khi cô mang thai."
+   "ten": "MC Huyền Trang VTV và Đức Huy",
+   "vi_sao": "Hâm nóng mạng xã hội bằng bộ ảnh đôi ngọt ngào trước ngày trọng đại."
   }
  ],
- "sap_dien_ra": [
-  {
-   "khi_nao": "6/12",
-   "su_kien": "Chương trình chính luận nghệ thuật đặc biệt 'Quảng Đà – Mạch nguồn bất khuất' tại Đà Nẵng",
-   "link": "https://vietnamnet.vn/chuong-trinh-chinh-luan-nghe-thuat-dac-biet-quang-da-mach-nguon-bat-khuat-2580988.html"
-  },
-  {
-   "khi_nao": "26/12",
-   "su_kien": "Đại nhạc hội Say Hi 2027 tại TP.HCM",
-   "link": "https://tuoitre.vn/negav-vang-mat-tai-dai-nhac-hoi-say-hi-2027-10026120118484152.htm"
-  }
- ],
- "generated_at": "2026-12-02T08:54:27.971399+00:00",
- "brewed_at": "2026-12-02T08:54:27.971399+00:00"
+ "sap_dien_ra": [],
+ "generated_at": "2026-12-03T11:26:23.831305+00:00",
+ "brewed_at": "2026-12-03T11:26:23.831305+00:00"
 }
