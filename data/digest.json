@@ -1,54 +1,95 @@
 {
- "tieu_diem": "Vbiz hôm nay rộn ràng với loạt tin tức đáng chú ý từ tình cảm, đời tư đến các lùm xùm xung quanh nghệ sĩ. Trong đó, phản ứng của Sở VH-TT TP.HCM về ồn ào của Cody Nam Võ và thông tin đời tư của các sao Việt đang là tâm điểm bàn tán của cư dân mạng. Mời các bạn cùng điểm qua những tin tức nóng hổi nhất tại quán cà phê showbiz sáng nay.",
+ "tieu_diem": "Cà phê sáng nay tràn ngập không khí âm nhạc và phim ảnh Vbiz! Sơn Tùng M-TP trở lại rầm rộ với MV 'Supercar' cùng màn diễu hành xích lô ở phố đi bộ Nguyễn Huệ, nhưng giai điệu lại nhận về nhiều ý kiến trái chiều. Trong khi đó, Giải Mai Vàng 2026 chính thức khởi động vòng bầu chọn với sự xuất hiện của các hạng mục mới dành cho concert. Ở một diễn biến khác, rapper Negav gây chú ý khi vắng mặt khỏi dàn nghệ sĩ đại nhạc hội Say Hi 2027.",
  "tin_chinh": [
   {
-   "tieu_de": "Sở VH-TT TP.HCM phản hồi về ồn ào của Cody Nam Võ",
-   "vi_sao": "Cơ quan chức năng chính thức lên tiếng trước những tranh cãi xoay quanh giá vé fanmeeting và thái độ của nam ca sĩ.",
-   "link": "https://kenh14.vn/so-vh-tt-tphcm-phan-hoi-ve-on-ao-cua-cody-nam-vo-215261203103511122.chn",
-   "nguon": "Kenh14",
-   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/3/avatar1796268812975-1796268813529591835779.jpg"
+   "tieu_de": "Supercar của Sơn Tùng M-TP: Nhìn thì thích, nghe thì hụt hẫng",
+   "vi_sao": "Sơn Tùng M-TP tái xuất với MV đậm chất văn hóa Việt và màn xuống phố bằng xích lô, song phần âm nhạc tiếp tục vướng nhiều ý kiến khen chê trái chiều.",
+   "link": "https://tuoitre.vn/supercar-cua-son-tung-m-tp-nhin-thi-thich-nghe-thi-hut-hang-100261203233230489.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/4/93342291440786767589347003461974924898153089n-17963147048591159089253-32-0-1138-1770-crop-1796343739422951599379.png"
   },
   {
-   "tieu_de": "MC Huyền Trang VTV và cầu thủ Đức Huy đếm ngược tới ngày trọng đại",
-   "vi_sao": "Cặp đôi chia sẻ bộ ảnh cưới mang chủ đề bố mẹ bỉm sữa ngọt ngào, nhận được nhiều lời chúc phúc.",
-   "link": "https://vietnamnet.vn/mc-huyen-trang-vtv-va-cau-thu-duc-huy-dem-nguoc-toi-ngay-trong-dai-2581412.html",
-   "nguon": "Vietnamnet",
-   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/3/hinh-anh-8-1802.jpeg?width=0&s=HA3iQAtzCAmLgYAMZSzzfQ"
+   "tieu_de": "Giải Mai Vàng 2026 bắt đầu vòng bầu chọn từ 4-12",
+   "vi_sao": "Mùa giải lần thứ 32 chính thức mở cổng bình chọn với 16 hạng mục, bổ sung thêm hai giải thưởng mới cho Đại nhạc hội và Concert cá nhân.",
+   "link": "https://tuoitre.vn/giai-mai-vang-2026-bat-dau-vong-bau-chon-tu-4-12-100261203051105807.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/2/2aoboreesk3ddrpq5aqdyxqwulwm4e5feczylcgw-1795285276513534783932-247-697-959-1836-crop-1796249223104795407913.jpg"
   },
   {
-   "tieu_de": "Viện trưởng Khánh Thi được chồng quỳ gối tặng quà, ảnh hiếm của NSND Quốc Khánh",
-   "vi_sao": "Khoản khoảnh khắc ngọt ngào của Phan Hiển dành cho vợ cùng sự xuất hiện hiếm hoi của NSND Quốc Khánh thu hút sự chú ý.",
-   "link": "https://vietnamnet.vn/sao-viet-3-12-2026-khanh-thi-duoc-tang-qua-anh-hiem-quoc-khanh-2581461.html",
-   "nguon": "Vietnamnet",
-   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/3/vien-truong-khanh-thi-duoc-chong-quy-goi-tang-qua-anh-hiem-cua-nsnd-quoc-khanh-2405.jpg?width=0&s=OhZ3O4hnWdcnfrTemQ2ABg"
+   "tieu_de": "Negav vắng mặt tại đại nhạc hội Say Hi 2027",
+   "vi_sao": "Dù vừa được công bố trong danh sách 27 nghệ sĩ tham gia, nam rapper sẽ không biểu diễn tại đêm đại nhạc hội diễn ra vào cuối tháng 12.",
+   "link": "https://tuoitre.vn/negav-vang-mat-tai-dai-nhac-hoi-say-hi-2027-10026120118484152.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/1/93363089510971112133528114196305124021354825n-1796125205484750552677-188-154-768-1082-crop-1796125524303996865236-18-85-490-841-crop-1796127689502308715713.jpg"
   },
   {
-   "tieu_de": "Á hậu Quốc tế Khánh Như lần đầu tiết lộ chuyện tình yêu với nam vương Tuấn Ngọc",
-   "vi_sao": "Người đẹp lần đầu trải lòng về hành trình thi đấu và chuyện tình cảm cá nhân trước công chúng.",
-   "link": "https://vietnamnet.vn/a-hau-quoc-te-khanh-nhu-lan-dau-tiet-lo-chuyen-tinh-yeu-voi-nam-vuong-tuan-ngoc-2581488.html",
+   "tieu_de": "Thúy Ngân tuổi 35 ngày càng quyến rũ, cảnh nóng với Steven Nguyễn gây chú ý",
+   "vi_sao": "Nữ diễn viên chứng tỏ độ thăng hạng nhan sắc khi tái xuất điện ảnh, đồng thời thu hút sự chú ý nhờ gu thời trang đối lập giữa thảm đỏ xa hoa và đời thường giản dị.",
+   "link": "https://dantri.com.vn/giai-tri/thuy-ngan-tuoi-35-ngay-cang-quyen-ru-canh-nong-voi-steven-nguyen-gay-chu-y-20261204113111813.htm",
+   "nguon": "Dân Trí",
+   "anh": "https://cdnphoto.dantri.com.vn/TFoxDrWe9nA_A6UHF3NrmtQQTDY=/2026/12/04/thuynganthumb-cropped-1796366131531.jpg"
+  },
+  {
+   "tieu_de": "Mỹ Tâm, Hiền Thục cùng ra sản phẩm mới và hé lộ 2 thế giới cảm xúc",
+   "vi_sao": "Hai nữ ca sĩ mang đến hai mảng màu âm nhạc đặc sắc dịp cuối năm: Mỹ Tâm da diết với 'Em vẫn ở đây', còn Hiền Thục gửi gắm tâm tư qua MV thánh ca 'Hang Bêlem'.",
+   "link": "https://vietnamnet.vn/doi-ban-my-tam-hien-thuc-cung-ra-san-pham-moi-he-lo-2-the-gioi-cam-xuc-2581766.html",
    "nguon": "Vietnamnet",
-   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/3/a-hau-quoc-te-khanh-nhu-lan-dau-tiet-lo-chuyen-tinh-yeu-voi-nam-vuong-tuan-ngoc-2565.gif?width=0&s=5jw9jZNI4LXoO3B3xPenug"
+   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/4/my-tam-hien-thuc-cung-ra-san-pham-moi-va-he-lo-2-the-gioi-cam-xuc-1024.jpg?width=0&s=-3h19Y6RB08jvusPqNK4LQ"
+  },
+  {
+   "tieu_de": "Tranh cãi giá vé fanmeeting của Cody Nam Võ, Sở Văn hóa và Thể thao TP.HCM nói gì?",
+   "vi_sao": "Ồn ào xung quanh giá vé và cách tương tác với người hâm mộ của nam ca sĩ đã nhận được phản hồi từ cơ quan quản lý về trách nhiệm phát ngôn của nghệ sĩ.",
+   "link": "https://tuoitre.vn/tranh-cai-gia-ve-fanmeeting-cua-cody-nam-vo-so-van-hoa-va-the-thao-tphcm-noi-gi-100261203034423261.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/2/90609017417071620307680813310037789567722542n-179624366451455215680-269-0-1123-1366-crop-179624411808343903512-0-199-726-1360-crop-1796253972299103875991.jpg"
+  },
+  {
+   "tieu_de": "Lý do Brad Pitt, Angelina Jolie ngừng tranh chấp tài sản",
+   "vi_sao": "Sau 5 năm căng thẳng pháp lý xoay quanh nhà máy rượu Château Miraval tại Pháp, cặp đôi quyền lực một thời đã chính thức khép lại vụ kiện cuối cùng.",
+   "link": "https://tuoitre.vn/ly-do-brad-pitt-angelina-jolie-ngung-tranh-chap-tai-san-100261204110600576.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/4/gettyimages-84978310-17963567051841826880021-46-0-1296-2000-crop-17963567175891270734961.jpg"
   }
  ],
  "dang_hot": [
   {
+   "ten": "Sơn Tùng M-TP",
+   "vi_sao": "Trở lại với MV Supercar, xuống phố Nguyễn Huệ quảng bá bằng xích lô và lọt top nghe nhiều trên Spotify Wrapped 2026."
+  },
+  {
+   "ten": "Thúy Ngân",
+   "vi_sao": "Gây sốt với thiết kế thảm đỏ 250 triệu và màn kết hợp ăn ý cùng Steven Nguyễn trong phim mới."
+  },
+  {
+   "ten": "Negav",
+   "vi_sao": "Trở thành tâm điểm bàn luận khi bất ngờ rút khỏi danh sách diễn đêm đại nhạc hội Say Hi."
+  },
+  {
    "ten": "Cody Nam Võ",
-   "vi_sao": "Vướng tranh cãi về giá vé fanmeeting và thái độ, nhận phản hồi từ Sở VH-TT TP.HCM."
+   "vi_sao": "Bị kéo vào làn sóng tranh cãi giá vé fanmeeting đến mức Sở Văn hóa và Thể thao TP.HCM phải lên tiếng."
   },
   {
-   "ten": "Khánh Thi - Phan Hiển",
-   "vi_sao": "Gây sốt với khoảnh khắc Phan Hiển quỳ gối tặng huy chương và quà cho vợ."
-  },
-  {
-   "ten": "Hữu Vi",
-   "vi_sao": "Chia sẻ loạt ảnh cưới lãng mạn giữa mây trời Tà Xùa."
-  },
-  {
-   "ten": "MC Huyền Trang VTV và Đức Huy",
-   "vi_sao": "Hâm nóng mạng xã hội bằng bộ ảnh đôi ngọt ngào trước ngày trọng đại."
+   "ten": "Zendaya & Tom Holland",
+   "vi_sao": "Gây chú ý khi chia sẻ quy tắc giữ lửa hôn nhân: không bao giờ xa nhau quá 3 tuần dù bận rộn."
   }
  ],
- "sap_dien_ra": [],
- "generated_at": "2026-12-03T11:26:23.831305+00:00",
- "brewed_at": "2026-12-03T11:26:23.831305+00:00"
+ "sap_dien_ra": [
+  {
+   "khi_nao": "04/12/2026",
+   "su_kien": "Mở cổng vòng bầu chọn Giải Mai Vàng lần thứ 32 năm 2026",
+   "link": "https://tuoitre.vn/giai-mai-vang-2026-bat-dau-vong-bau-chon-tu-4-12-100261203051105807.htm"
+  },
+  {
+   "khi_nao": "26/12/2026",
+   "su_kien": "Đại nhạc hội Say Hi 2027 diễn ra tại TP.HCM",
+   "link": "https://tuoitre.vn/negav-vang-mat-tai-dai-nhac-hoi-say-hi-2027-10026120118484152.htm"
+  },
+  {
+   "khi_nao": "Tháng 01/2027",
+   "su_kien": "Phát sóng series 10 phim ngắn cuối tuần của đạo diễn Hồ Ngọc Xum trên THVL1",
+   "link": "https://tuoitre.vn/dao-dien-ho-ngoc-xum-va-ap-luc-phim-het-ma-bua-com-van-con-100261203112433574.htm"
+  }
+ ],
+ "generated_at": "2026-12-04T07:51:04.317484+00:00",
+ "brewed_at": "2026-12-04T07:51:04.317484+00:00"
 }
