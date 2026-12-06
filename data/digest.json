@@ -1,95 +1,97 @@
 {
- "tieu_diem": "Showbiz Việt sôi động với thông tin diễn viên Khả Như chính thức xác nhận mang thai và đăng ảnh bên Huỳnh Phương, trong khi diễn viên Trúc Mai nhận quyết định thăng cấp bậc hàm từ Thiếu tá lên Trung tá. Ở mảng biểu diễn, concert \"Anh trai vượt ngàn chông gai\" tại Hưng Yên thu hút khoảng 50.000 khán giả, cùng chương trình nghệ thuật \"Lời thề non sông\" diễn ra đầy xúc động tại SVĐ Mỹ Đình. Ngoài ra, Liên hoan phim quốc tế Hà Nội lần thứ 8 vừa bế mạc và trao giải, còn bộ phim \"Running Man Vietnam 2026: Về nhà\" gây bất ngờ khi thông báo dừng chiếu rạp.",
+ "tieu_diem": "Chào buổi sáng cả nhà! Vbiz hôm nay rộn ràng hết nấc với chuỗi đại nhạc hội quy mô lớn, từ 50.000 khán giả phủ kín Mỹ Đình trong 'Lời thề non sông' cho đến đêm concert Anh trai vượt ngàn chông gai bùng nổ tại Hưng Yên. Hai giọng ca Mỹ Tâm và Võ Hạ Trâm đồng loạt tái xuất với những sản phẩm âm nhạc giàu xúc động. Trong khi đó, chung kết Miss Charm 2026 tại TP.HCM đã chính thức tìm ra chủ nhân vương miện là người đẹp Philippines, còn đại diện Việt Nam dừng chân ở top 22.",
  "tin_chinh": [
   {
-   "tieu_de": "Mỹ Tâm ra mắt MV 'Em vẫn ở đây' phiên bản one-shot không chỉnh sửa",
-   "vi_sao": "Ca khúc từng khiến nữ ca sĩ bật khóc trước 25.000 khán giả tại concert nay được phát hành chính thức bằng bản thu demo đầu tiên.",
+   "tieu_de": "Mỹ Tâm chính thức ra mắt MV 'Em vẫn ở đây' dạng one-shot",
+   "vi_sao": "Ca khúc từng làm Họa mi tóc nâu rơi nước mắt trước 25.000 khán giả nay được phát hành với bản thu demo đầu tiên và MV one-shot không chỉnh sửa.",
    "link": "https://tuoitre.vn/my-tam-ra-mat-ca-khuc-tung-khien-co-roi-nuoc-mat-truoc-25000-khan-gia-100261205072125234.htm",
    "nguon": "Tuổi Trẻ",
    "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/5/9396369791684136469759630217518989835416943n-1796429730941480131769-194-54-1160-1599-crop-17964299731101803224154.jpg"
   },
   {
-   "tieu_de": "Sơn Tùng M-TP trở lại với MV 'Supercar' và màn xuống phố quảng bá nhạc",
-   "vi_sao": "Sản phẩm âm nhạc mới đậm chất văn hóa Việt nhận nhiều luồng ý kiến trái chiều, đồng thời màn xuống phố của anh cũng bị so sánh với HIEUTHUHAI.",
+   "tieu_de": "Concert 3 'Anh trai vượt ngàn chông gai' bùng nổ với 40 ca khúc",
+   "vi_sao": "Đêm diễn tại Hưng Yên thu hút hàng chục ngàn khán giả với sân khấu chiếc khiên khổng lồ, đi kèm khoảnh khắc vỡ òa khi MC Đại Nghĩa bật khóc vì sinh nhật bất bất ngờ.",
+   "link": "https://vietnamnet.vn/mc-dai-nghia-bat-khoc-va-dem-nhac-bung-no-cua-cac-anh-tai-atvncg-2582288.html",
+   "nguon": "Vietnamnet",
+   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/6/mc-dai-nghia-bat-khoc-va-dem-nhac-bung-no-40-ca-khuc-cua-cac-anh-tai-30.jpg?width=0&s=qpjB1H20csvzVuFrjyc8EA"
+  },
+  {
+   "tieu_de": "50.000 khán giả phủ kín Mỹ Đình trong chương trình 'Lời thề non sông'",
+   "vi_sao": "Đại nhạc hội nghệ thuật chính luận gây ấn tượng mạnh nhờ những đại cảnh hào hùng qua giọng hát của NSND Tự Long, Hòa Minzy và cậu bé 13 tuổi Đinh Tiến Phúc.",
+   "link": "https://znews.vn/50000-khan-gia-hoa-minh-vao-khong-khi-hao-hung-cua-loi-the-non-song-post1701424.html",
+   "nguon": "Znews",
+   "anh": "https://photo.znews.vn/w660/Uploaded/vrwqcqdjw/2026_12_06/concert_50_znews.jpg"
+  },
+  {
+   "tieu_de": "Người đẹp Philippines đăng quang Miss Charm 2026 tại TP.HCM",
+   "vi_sao": "Vượt qua 44 thí sinh, Apriel Deguilmo Smith giành vương miện cao nhất, trong khi đại diện Việt Nam Nguyễn Ngọc Trà My dừng bước ở top 22.",
+   "link": "https://thanhnien.vn/nhan-sac-nguoi-dep-philippines-vua-dang-quang-miss-charm-tai-viet-nam-18526120610013731.htm",
+   "nguon": "Thanh Niên",
+   "anh": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/6/miss-charm-03-1796524343116286135365-316-0-1566-2000-crop-17965260769571997618704.jpg"
+  },
+  {
+   "tieu_de": "Sơn Tùng M-TP trở lại với MV 'Supercar' gây nhiều ý kiến trái chiều",
+   "vi_sao": "Sản phẩm âm nhạc mới ghi điểm nhờ tôn vinh văn hóa Việt nhưng phần nhạc lại nhận về không ít phản hồi hụt hẫng từ người nghe.",
    "link": "https://tuoitre.vn/supercar-cua-son-tung-m-tp-nhin-thi-thich-nghe-thi-hut-hang-100261203233230489.htm",
    "nguon": "Tuổi Trẻ",
    "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/4/93342291440786767589347003461974924898153089n-17963147048591159089253-32-0-1138-1770-crop-1796343739422951599379.png"
   },
   {
-   "tieu_de": "Giải Mai Vàng 2026 chính thức mở vòng bầu chọn từ 4-12",
-   "vi_sao": "Vòng bầu chọn Giải Mai Vàng lần thứ 32 bắt đầu bước vào giai đoạn quyết định với 16 hạng mục tranh giải thuộc nhiều lĩnh vực nghệ thuật.",
-   "link": "https://tuoitre.vn/giai-mai-vang-2026-bat-dau-vong-bau-chon-tu-4-12-100261203051105807.htm",
+   "tieu_de": "Võ Hạ Trâm ra mắt album 'Cánh chim tự do' sau 6 năm ấp ủ",
+   "vi_sao": "Nữ ca sĩ trình làng sản phẩm gồm 11 ca khúc nhằm đánh dấu chặng đường gần 20 năm ca hát và tìm kiếm sự tự do trong âm nhạc.",
+   "link": "https://tuoitre.vn/vo-ha-tram-tim-tu-do-trong-am-nhac-sau-gan-20-nam-ca-hat-100261205065547813.htm",
    "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/2/2aoboreesk3ddrpq5aqdyxqwulwm4e5feczylcgw-1795285276513534783932-247-697-959-1836-crop-1796249223104795407913.jpg"
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/5/vo-ha-tram-edit-back-emp-17964313888521688046250-132-568-835-1693-crop-17964314310791789425870.jpg"
   },
   {
-   "tieu_de": "Làn sóng xanh 2026 khởi động với chủ đề 'Thế hệ độc bản'",
-   "vi_sao": "Giải thưởng âm nhạc uy tín tiếp tục hành trình tôn vinh các nghệ sĩ có bản sắc riêng biệt và sản phẩm âm nhạc nổi bật trong năm.",
-   "link": "https://thanhnien.vn/khoi-dong-lan-song-xanh-ton-vinh-the-he-doc-ban-cua-nhac-viet-nam-2026-185261205122939782.htm",
-   "nguon": "Thanh Niên",
-   "anh": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/5/hinhf-17964479783301364120924-0-0-1600-2560-crop-17964483233001371279676.jpg"
-  },
-  {
-   "tieu_de": "Sở VH&TT TP.HCM phản hồi về tranh cãi giá vé fanmeeting của Cody Nam Võ",
-   "vi_sao": "Trước những bức xúc của người hâm mộ về giá vé và quyền lợi, cơ quan quản lý đã lên tiếng nhấn mạnh trách nhiệm tương tác của nghệ sĩ.",
+   "tieu_de": "Sở VH-TT TP.HCM phản hồi về vụ tranh cãi giá vé fanmeeting Cody Nam Võ",
+   "vi_sao": "Trước những xôn xao về giá vé và ứng xử với fan của nam ca sĩ, cơ quan quản lý đã lên tiếng nhấn mạnh trách nhiệm tương tác của nghệ sĩ trên mạng xã hội.",
    "link": "https://tuoitre.vn/tranh-cai-gia-ve-fanmeeting-cua-cody-nam-vo-so-van-hoa-va-the-thao-tphcm-noi-gi-100261203034423261.htm",
    "nguon": "Tuổi Trẻ",
    "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/2/90609017417071620307680813310037789567722542n-179624366451455215680-269-0-1123-1366-crop-179624411808343903512-0-199-726-1360-crop-1796253972299103875991.jpg"
   },
   {
-   "tieu_de": "Hậu Hoàng xúc động cập nhật tình hình sau 2 tuần điều trị ung thư máu",
-   "vi_sao": "Nữ YouTuber nhận được nhiều sự quan tâm và động viên từ khán giả khi chia sẻ thông tin mới nhất về quá trình chữa bệnh.",
-   "link": "https://kenh14.vn/hau-hoang-khoc-khi-nhan-ket-qua-sau-2-tuan-dieu-tri-ung-thu-mau-215261205103244275.chn",
-   "nguon": "Kenh14",
-   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/5/avatar1796441464363-1796441466945980460714.jpg"
-  },
-  {
-   "tieu_de": "Võ Hạ Trâm ra mắt album 'Cánh chim tự do' sau 6 năm chuẩn bị",
-   "vi_sao": "Album gồm 11 ca khúc đánh dấu bước chuyển mình tìm kiếm sự tự do và màu sắc mới trong âm nhạc sau gần 20 năm ca hát.",
-   "link": "https://tuoitre.vn/vo-ha-tram-tim-tu-do-trong-am-nhac-sau-gan-20-nam-ca-hat-100261205065547813.htm",
+   "tieu_de": "Giải Mai Vàng 2026 chính thức mở vòng bầu chọn từ ngày 4-12",
+   "vi_sao": "Mùa giải thứ 32 bước vào giai đoạn bình chọn gay kịch với 16 hạng mục trải dài ở các lĩnh vực âm nhạc, sân khấu, điện ảnh và concert.",
+   "link": "https://tuoitre.vn/giai-mai-vang-2026-bat-dau-vong-bau-chon-tu-4-12-100261203051105807.htm",
    "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/5/vo-ha-tram-edit-back-emp-17964313888521688046250-132-568-835-1693-crop-17964314310791789425870.jpg"
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/2/2aoboreesk3ddrpq5aqdyxqwulwm4e5feczylcgw-1795285276513534783932-247-697-959-1836-crop-1796249223104795407913.jpg"
   }
  ],
  "dang_hot": [
   {
    "ten": "Mỹ Tâm",
-   "vi_sao": "Gây bão khi phát hành MV 'Em vẫn ở đây' phiên bản demo mộc mạc từng làm cô bật khóc trên sân khấu."
+   "vi_sao": "Gây chú ý khi phát hành MV 'Em vẫn ở đây' dạng one-shot không qua chỉnh sửa."
+  },
+  {
+   "ten": "MC Đại Nghĩa",
+   "vi_sao": "Bật khóc ngay trên sân khấu concert Anh trai vượt ngàn chông gai khi được các nghệ sĩ tổ chức sinh nhật bất ngờ."
   },
   {
    "ten": "Sơn Tùng M-TP",
-   "vi_sao": "Trở lại cùng MV 'Supercar' và màn xuống phố quảng bá nhạc thu hút nhiều bình luận từ cộng đồng mạng."
+   "vi_sao": "Đứng đầu bảng xếp hạng Spotify Wrapped 2026 tại Việt Nam và vừa trình làng MV 'Supercar'."
   },
   {
-   "ten": "Kỳ Duyên",
-   "vi_sao": "Khoảnh khắc cùng Thiên Ân xoa bụng bầu Khánh Vân tại sự kiện bất ngờ tạo nên luồng tranh luận trái chiều."
+   "ten": "Apriel Deguilmo Smith",
+   "vi_sao": "Vận động viên, người mẫu Philippines vừa vượt 44 đối thủ để trở thành tân Miss Charm 2026."
   },
   {
    "ten": "Cody Nam Võ",
-   "vi_sao": "Vướng tranh cãi xoay quanh mức giá vé và quyền lợi trong buổi fanmeeting đến mức Sở VH&TT TP.HCM phải lên tiếng."
-  },
-  {
-   "ten": "Jaysonlei",
-   "vi_sao": "Gây chú ý khi chiều fan hết nấc với sự kiện fanmeeting kéo dài kỷ lục lên tới 10 tiếng đồng hồ tại Hà Nội."
+   "vi_sao": "Trở thành tâm điểm bàn tán vì mức giá vé fanmeeting và cách ứng xử với người hâm mộ."
   }
  ],
  "sap_dien_ra": [
   {
-   "khi_nao": "Từ 04/12/2026",
-   "su_kien": "Vòng bầu chọn Giải Mai Vàng 2026 chính thức diễn ra",
-   "link": "https://tuoitre.vn/giai-mai-vang-2026-bat-dau-vong-bau-chon-tu-4-12-100261203051105807.htm"
-  },
-  {
-   "khi_nao": "Cuối năm 2026",
-   "su_kien": "Đại nhạc hội V Concert 2026 lần đầu tiên được tổ chức tại TP.HCM",
+   "khi_nao": "cuối năm 2026",
+   "su_kien": "Đại nhạc hội V Concert 2026 lần đầu tiên được đưa vào tổ chức tại TP.HCM",
    "link": "https://tuoitre.vn/v-concert-2026-lan-dau-to-chuc-tai-tphcm-100261205081458441.htm"
   },
   {
-   "khi_nao": "Tháng 01/2027",
-   "su_kien": "Phim ngắn của đạo diễn Hồ Ngọc Xum chính thức phát sóng trên THVL1",
-   "link": "https://tuoitre.vn/dao-dien-ho-ngoc-xum-va-ap-luc-phim-het-ma-bua-com-van-con-100261203112433574.htm"
+   "khi_nao": "năm 2027",
+   "su_kien": "Công ty của 'phù thủy K-pop' Lee Soo Man dự kiến tổ chức 3 đại nhạc hội tại tỉnh Gia Lai",
+   "link": "https://tuoitre.vn/phu-thuy-k-pop-lee-soo-man-lam-dai-nhac-hoi-tai-viet-nam-100261205175555135.htm"
   }
  ],
- "generated_at": "2026-12-05T23:12:11.704468+00:00",
- "brewed_at": "2026-12-05T07:34:17.223513+00:00"
+ "generated_at": "2026-12-06T03:55:04.545734+00:00",
+ "brewed_at": "2026-12-06T03:55:04.545734+00:00"
 }
