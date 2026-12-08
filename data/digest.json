@@ -1,81 +1,84 @@
 {
- "tieu_diem": "Showbiz Việt sôi động với việc ca sĩ LyLy lên tiếng đính chính bài đăng gây bàn tán trên mạng xã hội. Ở mảng phim ảnh và truyền hình, các dự án như \"Căn nhà không mái che\" và \"Mẹ Mìn: Giao kèo với quỷ\" đang nhận được sự chú ý từ công chúng. Bên cạnh đó, sự kiện Vietnam iContent 2026 chuẩn bị diễn ra quy tụ hơn 100 nghệ sĩ, cùng màn trình diễn ca khúc mới từ Hồ Ngọc Hà và Hoàng Thùy Linh.",
+ "tieu_diem": "Vbiz hôm nay rộn ràng tin vui khi dàn sao loạt phim giờ vàng VTV và các chương trình truyền hình lần lượt báo tin có con đầu lòng. Bên cạnh đó, bầu không khí âm nhạc và điện ảnh cuối năm cũng nóng lên với các album mới, dự án phim rạp cùng những dấu ấn Việt Nam vươn tầm quốc tế.",
  "tin_chinh": [
   {
-   "tieu_de": "Miss Charm chấm dứt hợp tác với MGI, thu hồi danh hiệu người đẹp Thái Lan",
-   "vi_sao": "Sau những cáo buộc mua bán giải gây ồn ào, BTC Miss Charm chính thức hủy hợp tác bản quyền với MGI và tước toàn bộ giải thưởng của đại diện Thái Lan.",
-   "link": "https://tuoitre.vn/miss-charm-cham-dut-hop-tac-voi-ong-nawat-thu-hoi-danh-hieu-cua-nguoi-dep-thai-lan-100261206221914735.htm",
+   "tieu_de": "Cặp diễn viên phim giờ vàng VTV có tin vui",
+   "vi_sao": "Nữ diễn viên quen thuộc của màn ảnh nhỏ VTV khiến người hâm mộ vỡ òa khi thông báo đang mang thai con đầu lòng.",
+   "link": "https://kenh14.vn/dien-vien-anh-dao-loi-ve-mien-hoa-mang-thai-con-dau-long-215261208070633202.chn",
+   "nguon": "Kenh14",
+   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/8/anh-man-hinh-2026-12-08-luc-0910229-1796699908068828692231-0-68-516-894-crop-1796699915091459258315.png"
+  },
+  {
+   "tieu_de": "Khả Như: 'Đang làm em bé tự nhiên trở thành mẹ của em bé'",
+   "vi_sao": "Sau màn cầu hôn rớt nhẫn gây sốt, diễn viên Khả Như và bạn trai Huỳnh Phương báo tin vui sắp đón con đầu lòng.",
+   "link": "https://tuoitre.vn/kha-nhu-dang-lam-em-be-tu-nhien-tro-thanh-me-cua-em-be-100261206092918806.htm",
    "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/7/helena-sarakan-edit-17966047624341656490758-171-0-1771-2560-crop-17966048170181761257469.jpg"
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/7/kha-nhu-17966365609771224986390-37-61-598-959-crop-1796636600117802226357.jpg"
   },
   {
-   "tieu_de": "Mỹ Tâm chính thức ra mắt ca khúc từng gây xúc động trước 25.000 khán giả",
-   "vi_sao": "Nữ ca sĩ phát hành 'Em vẫn ở đây' với bản thu demo nguyên bản cùng MV one-shot không qua chỉnh sửa sau hiệu ứng bùng nổ từ concert.",
-   "link": "https://tuoitre.vn/my-tam-ra-mat-ca-khuc-tung-khien-co-roi-nuoc-mat-truoc-25000-khan-gia-100261205072125234.htm",
-   "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/5/9396369791684136469759630217518989835416943n-1796429730941480131769-194-54-1160-1599-crop-17964299731101803224154.jpg"
+   "tieu_de": "Thu Trang chấp nhận việc phải ngưng đóng phim sau tai nạn, Tiến Luật gọi cho 20 bác sĩ ngay trong đêm",
+   "vi_sao": "Lần đầu kể lại biến cố nghiêm trọng, Thu Trang chia sẻ về sự đồng hành và những an ủi của Tiến Luật giúp cô vượt qua.",
+   "link": "https://kenh14.vn/thu-trang-chap-nhan-viec-phai-ngung-dong-phim-sau-tai-nan-tien-luat-goi-cho-20-bac-si-ngay-trong-dem-215261208094400359.chn",
+   "nguon": "Kenh14",
+   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/8/avatar1796697670408-1796697670959351512492.jpg"
   },
   {
-   "tieu_de": "Phim kinh dị 18+ 'Con mắt thứ 3' thu 20 tỷ, vươn lên dẫn đầu phòng vé",
-   "vi_sao": "Tác phẩm của đạo diễn Hàm Trần đã chính thức vượt mặt 'Trại giam hạnh phúc' để chiếm vị trí số 1 tại các rạp chiếu Việt.",
-   "link": "https://vietnamnet.vn/trai-giam-hanh-phuc-giam-nhiet-phim-18-con-mat-thu-3-thu-20-ty-2582627.html",
-   "nguon": "Vietnamnet",
-   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/trai-giam-hanh-phuc-giam-nhiet-phim-18-con-mat-thu-3-thu-20-ty-334.jpeg?width=0&s=JIXr_WW0fMUnUCFjgHd_gA"
-  },
-  {
-   "tieu_de": "Sơn Tùng M-TP trở lại với MV 'Supercar' và càn quét Spotify Wrapped 2026",
-   "vi_sao": "Nam ca sĩ gây chú ý lớn khi lồng ghép yếu tố văn hóa Việt vào MV mới, đồng thời đứng top đầu bảng tổng kết năm của Spotify tại Việt Nam.",
-   "link": "https://tuoitre.vn/supercar-cua-son-tung-m-tp-nhin-thi-thich-nghe-thi-hut-hang-100261203233230489.htm",
-   "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/4/93342291440786767589347003461974924898153089n-17963147048591159089253-32-0-1138-1770-crop-1796343739422951599379.png"
-  },
-  {
-   "tieu_de": "Võ Hạ Trâm ra mắt album 'Cánh chim tự do' sau 6 năm chuẩn bị",
-   "vi_sao": "Đánh dấu chặng đường gần 20 năm làm nghề, nữ ca sĩ trình làng sản phẩm gồm 11 bài hát thể hiện sự chuyển mình tự do trong nghệ thuật.",
+   "tieu_de": "Võ Hạ Trâm tìm 'tự do' trong âm nhạc sau gần 20 năm ca hát",
+   "vi_sao": "Nữ ca sĩ ra mắt album Cánh chim tự do gồm 11 ca khúc, đánh dấu chặng đường tìm kiếm màu sắc âm nhạc mới sau 6 năm ấp ủ.",
    "link": "https://tuoitre.vn/vo-ha-tram-tim-tu-do-trong-am-nhac-sau-gan-20-nam-ca-hat-100261205065547813.htm",
    "nguon": "Tuổi Trẻ",
    "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/5/vo-ha-tram-edit-back-emp-17964313888521688046250-132-568-835-1693-crop-17964314310791789425870.jpg"
   },
   {
-   "tieu_de": "NSƯT Hoài Linh lặng lẽ tưởng nhớ nghệ sĩ Chí Tài dịp giỗ 6 năm",
-   "vi_sao": "Chuyến bay sang Mỹ trùng vào ngày mất âm lịch của người tri kỷ đã trở thành dịp để Hoài Linh thắp hương tưởng nhớ cố nghệ sĩ.",
-   "link": "https://tuoitre.vn/hoai-linh-tuong-nho-chi-tai-dip-gio-6-nam-100261206104532077.htm",
+   "tieu_de": "Mỹ Tâm ra mắt ca khúc từng khiến cô rơi nước mắt trước 25.000 khán giả",
+   "vi_sao": "Nữ ca sĩ chính thức phát hành ca khúc 'Em vẫn ở đây' với bản thu demo đầu tiên và MV one-shot không chỉnh sửa.",
+   "link": "https://tuoitre.vn/my-tam-ra-mat-ca-khuc-tung-khien-co-roi-nuoc-mat-truoc-25000-khan-gia-100261205072125234.htm",
    "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/6/chitaihoailinh-1796528624895870183570-0-0-719-1151-crop-1796528673828950100786-0-178-578-1104-crop-1796534001535676880996.jpg"
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/5/9396369791684136469759630217518989835416943n-1796429730941480131769-194-54-1160-1599-crop-17964299731101803224154.jpg"
   },
   {
-   "tieu_de": "Dàn sao Việt xót xa thương tiếc TikToker Đan Thy qua đời ở tuổi 23",
-   "vi_sao": "Trấn Thành, Ninh Dương Lan Ngọc và nhiều nghệ sĩ đã gửi lời chia buồn sâu sắc trước sự ra đi đột ngột của cô gái trẻ vì căn bệnh ung thư máu.",
-   "link": "https://vietnamnet.vn/tran-thanh-lan-ngoc-va-nhieu-nghe-si-thuong-tiec-tiktoker-dan-thy-qua-doi-2582619.html",
-   "nguon": "Vietnamnet",
-   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/7/tran-thanh-lan-ngoc-va-nhieu-nghe-si-thuong-tiec-dan-thy-qua-doi-o-tuoi-23-225.jpeg?width=0&s=Z3MNXhFWT5A2R69Z18FLBg"
+   "tieu_de": "HIEUTHUHAI chung sân khấu cùng CORTIS, Hwasa và loạt sao Hàn tháng 1-2027",
+   "vi_sao": "Nam rapper là đại diện Việt Nam duy nhất góp mặt tại lễ trao giải Golden Disc Awards lần thứ 41.",
+   "link": "https://tuoitre.vn/hieuthuhai-chung-san-khau-cung-cortis-hwasa-va-loat-sao-han-thang-1-2027-100261207184009657.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/7/60528717613419902710615344379344059046938663n-17966434713562121970668-237-189-972-1365-crop-17966464996531161751791.jpg"
   }
  ],
  "dang_hot": [
   {
-   "ten": "Miss Charm 2026",
-   "vi_sao": "Vừa hạ màn với chiến thắng của đại diện Philippines, nhưng gây chú ý mạnh nhất là các vụ ồn ào tố bán giải và tước danh hiệu."
+   "ten": "Khả Như - Huỳnh Phương",
+   "vi_sao": "Báo tin vui sắp đón con đầu lòng sau màn cầu hôn gây chú ý."
   },
   {
-   "ten": "Sơn Tùng M-TP",
-   "vi_sao": "Tiếp tục là tâm điểm thảo luận với MV 'Supercar' nhận nhiều luồng ý kiến trái chiều và vị trí dẫn đầu trên Spotify Wrapped 2026."
+   "ten": "Đào Tố Loan",
+   "vi_sao": "Vinh dự diễn vai chính Tosca trên sân khấu nhà hát opera lớn nhất Belarus."
   },
   {
-   "ten": "Minh Hằng",
-   "vi_sao": "Gây chú ý khi hóa thân thành nhân vật ma mị trong bộ phim kinh dị 'Mẹ Mìn: Giao kèo với quỷ'."
+   "ten": "HIEUTHUHAI",
+   "vi_sao": "Được xướng tên là đại diện Việt Nam duy nhất xuất hiện tại Golden Disc Awards 2027."
   },
   {
-   "ten": "Đinh Tiến Dũng",
-   "vi_sao": "Tạo bất ngờ lớn cho khán giả khi xuất hiện biểu diễn tại concert Anh trai vượt ngàn chông gai."
+   "ten": "Thu Trang - Tiến Luật",
+   "vi_sao": "Chia sẻ về biến cố tai nạn nghiêm trọng và sự chăm sóc tận tâm của ông xã."
   }
  ],
  "sap_dien_ra": [
   {
+   "khi_nao": "Tối nay",
+   "su_kien": "Nghệ sĩ violin Manami Ito biểu diễn tại Lễ trao giải VinFuture 2026 ở Nhà hát Hồ Gươm, Hà Nội.",
+   "link": "https://tuoitre.vn/manami-ito-dien-tai-vinfuture-toi-nay-nghe-si-choi-violin-bang-canh-tay-gia-10026120414294335.htm"
+  },
+  {
    "khi_nao": "Cuối năm 2026",
-   "su_kien": "Đại nhạc hội V Concert 2026 lần đầu tiên đến với khán giả TP.HCM",
+   "su_kien": "Đại nhạc hội V Concert lần đầu tiên tổ chức tại TP.HCM sau mùa đầu thành công ở Hà Nội.",
    "link": "https://tuoitre.vn/v-concert-2026-lan-dau-to-chuc-tai-tphcm-100261205081458441.htm"
+  },
+  {
+   "khi_nao": "Năm 2027",
+   "su_kien": "Công ty Blooming Sky của 'phù thủy K-pop' Lee Soo Man tổ chức 3 đại nhạc hội tại tỉnh Gia Lai.",
+   "link": "https://tuoitre.vn/phu-thuy-k-pop-lee-soo-man-lam-dai-nhac-hoi-tai-viet-nam-100261205175555135.htm"
   }
  ],
- "generated_at": "2026-12-07T15:05:47.363727+00:00",
- "brewed_at": "2026-12-07T03:23:38.763169+00:00"
+ "generated_at": "2026-12-08T04:17:27.363427+00:00",
+ "brewed_at": "2026-12-08T04:17:27.363427+00:00"
 }
