@@ -1,84 +1,90 @@
 {
- "tieu_diem": "Showbiz Việt đang sôi động với thông tin đại nhạc hội V Concert 2026 lần đầu cập bến TP.HCM, cùng sự trở lại của diễn viên Trần Bảo Sơn sau 10 năm vắng bóng. Trong khi đó, MC Trấn Thành gây chú ý với lịch diễn tại Mỹ, ca sĩ Hoàng Bách hòa giọng cùng người mẹ 85 tuổi mừng 25 năm làm nghề, còn diễn viên Kim Nhã phải đính chính tin đồn thất thiệt về bệnh hiểm nghèo. Ngoài ra, nhiều nghệ sĩ như Thu Trang, Ngô Kiến Huy và Lâm Thanh Mỹ cũng thu hút sự quan tâm khi có những trải lòng về công việc lẫn cuộc sống cá nhân.",
+ "tieu_diem": "Sáng nay Vbiz đón nhiều tin hỷ lẫn thông tin chú ý từ các sao Việt! Nam diễn viên Bi Max vừa tổ chức đám cưới tràn ngập quà khủng gồm 14 cây vàng và sổ đỏ, có cả NSƯT Hoài Linh làm chủ hôn. Cùng lúc đó, cặp đôi Khả Như - Huỳnh Phương báo tin vui sắp đón con đầu lòng. Ở một diễn biến khác, tình hình sức khỏe của NSND Công Lý đang được bác sĩ theo dõi nguy cơ viêm tụy cấp, còn đấu trường MGI All Stars thì lại gây sốt vì màn chấm điểm khó hiểu.",
  "tin_chinh": [
   {
-   "tieu_de": "Cặp diễn viên phim giờ vàng VTV có tin vui",
-   "vi_sao": "Nữ diễn viên quen thuộc của màn ảnh nhỏ VTV khiến người hâm mộ vỡ òa khi thông báo đang mang thai con đầu lòng.",
-   "link": "https://kenh14.vn/dien-vien-anh-dao-loi-ve-mien-hoa-mang-thai-con-dau-long-215261208070633202.chn",
+   "tieu_de": "Bi Max nhận quà cưới 14 cây vàng và sổ đỏ, NSƯT Hoài Linh làm chủ hôn",
+   "vi_sao": "Đám cưới của nam diễn viên gây sốt mạng xã hội khi nhận 14 cây vàng, sổ đỏ từ nhà gái và 1 tỷ đồng tiền mặt từ mẹ đẻ, cùng sự xuất hiện của NSƯT Hoài Linh trong vai trò chủ hôn.",
+   "link": "https://kenh14.vn/nam-dien-vien-viet-nhan-14-cay-vang-so-do-so-tiet-kiem-tu-nha-gai-nhan-mot-ty-dong-tien-mat-tu-me-de-215261209062044025.chn",
    "nguon": "Kenh14",
-   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/8/anh-man-hinh-2026-12-08-luc-0910229-1796699908068828692231-0-68-516-894-crop-1796699915091459258315.png"
+   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/8/avatar1796771966501-17967719673722071281395-0-42-630-1050-crop-17967720042561452916835.webp"
   },
   {
-   "tieu_de": "Khả Như: 'Đang làm em bé tự nhiên trở thành mẹ của em bé'",
-   "vi_sao": "Sau màn cầu hôn rớt nhẫn gây sốt, diễn viên Khả Như và bạn trai Huỳnh Phương báo tin vui sắp đón con đầu lòng.",
+   "tieu_de": "Khả Như và Huỳnh Phương chuẩn bị đón con đầu lòng",
+   "vi_sao": "Sau màn cầu hôn rớt nhẫn hót hòn họt vào tháng 11, diễn viên Khả Như và bạn trai Huỳnh Phương chính thức thông báo tin vui sắp lên chức bố mẹ.",
    "link": "https://tuoitre.vn/kha-nhu-dang-lam-em-be-tu-nhien-tro-thanh-me-cua-em-be-100261206092918806.htm",
    "nguon": "Tuổi Trẻ",
    "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/7/kha-nhu-17966365609771224986390-37-61-598-959-crop-1796636600117802226357.jpg"
   },
   {
-   "tieu_de": "Thu Trang chấp nhận việc phải ngưng đóng phim sau tai nạn, Tiến Luật gọi cho 20 bác sĩ ngay trong đêm",
-   "vi_sao": "Lần đầu kể lại biến cố nghiêm trọng, Thu Trang chia sẻ về sự đồng hành và những an ủi của Tiến Luật giúp cô vượt qua.",
-   "link": "https://kenh14.vn/thu-trang-chap-nhan-viec-phai-ngung-dong-phim-sau-tai-nan-tien-luat-goi-cho-20-bac-si-ngay-trong-dem-215261208094400359.chn",
+   "tieu_de": "Cập nhật sức khỏe NSND Công Lý: Bác sĩ nghi ngờ nguy cơ viêm tụy cấp",
+   "vi_sao": "Vợ NSND Công Lý chia sẻ các chỉ số cơ bản hiện chưa đáng lo ngại nhưng nam nghệ sĩ vẫn cần theo dõi kĩ do bác sĩ nghi ngờ nguy cơ viêm tụy cấp.",
+   "link": "https://kenh14.vn/tinh-hinh-suc-khoe-cua-nsnd-cong-ly-sau-khi-di-xet-nghiem-215261209090341023.chn",
    "nguon": "Kenh14",
-   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/8/avatar1796697670408-1796697670959351512492.jpg"
+   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/9/avatar1796781703358-1796781703906912195797-0-0-306-490-crop-17967817557281897284267.png"
   },
   {
-   "tieu_de": "Võ Hạ Trâm tìm 'tự do' trong âm nhạc sau gần 20 năm ca hát",
-   "vi_sao": "Nữ ca sĩ ra mắt album Cánh chim tự do gồm 11 ca khúc, đánh dấu chặng đường tìm kiếm màu sắc âm nhạc mới sau 6 năm ấp ủ.",
-   "link": "https://tuoitre.vn/vo-ha-tram-tim-tu-do-trong-am-nhac-sau-gan-20-nam-ca-hat-100261205065547813.htm",
+   "tieu_de": "Vân Trang hóa đả nữ đầy khác lạ trong 'Phi vụ bông tuyết vàng'",
+   "vi_sao": "Nữ diễn viên tái xuất màn ảnh rộng với mái tóc nâu đồng dài ngang eo, tiết lộ đã chủ động học võ từ trước để tự tin chinh phục vai diễn hành động.",
+   "link": "https://tuoitre.vn/van-trang-dong-phi-vu-bong-tuyet-vang-de-thoa-uoc-mo-lam-da-nu-100261208194931072.htm",
    "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/5/vo-ha-tram-edit-back-emp-17964313888521688046250-132-568-835-1693-crop-17964314310791789425870.jpg"
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/8/van-trang-17967355312641687867474-140-0-1034-1430-crop-17967355836541816292043.jpeg"
   },
   {
-   "tieu_de": "Mỹ Tâm ra mắt ca khúc từng khiến cô rơi nước mắt trước 25.000 khán giả",
-   "vi_sao": "Nữ ca sĩ chính thức phát hành ca khúc 'Em vẫn ở đây' với bản thu demo đầu tiên và MV one-shot không chỉnh sửa.",
-   "link": "https://tuoitre.vn/my-tam-ra-mat-ca-khuc-tung-khien-co-roi-nuoc-mat-truoc-25000-khan-gia-100261205072125234.htm",
+   "tieu_de": "NSƯT Hoài Linh lặng lẽ tưởng nhớ cố nghệ sĩ Chí Tài dịp giỗ 6 năm",
+   "vi_sao": "Chuyến bay sang Mỹ vô tình trùng với ngày mất âm lịch của cố nghệ sĩ Chí Tài, giúp Hoài Linh có cơ hội lặng lẽ thắp hương tưởng nhớ người tri kỷ.",
+   "link": "https://tuoitre.vn/hoai-linh-tuong-nho-chi-tai-dip-gio-6-nam-100261206104532077.htm",
    "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/5/9396369791684136469759630217518989835416943n-1796429730941480131769-194-54-1160-1599-crop-17964299731101803224154.jpg"
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/6/chitaihoailinh-1796528624895870183570-0-0-719-1151-crop-1796528673828950100786-0-178-578-1104-crop-1796534001535676880996.jpg"
   },
   {
-   "tieu_de": "HIEUTHUHAI chung sân khấu cùng CORTIS, Hwasa và loạt sao Hàn tháng 1-2027",
-   "vi_sao": "Nam rapper là đại diện Việt Nam duy nhất góp mặt tại lễ trao giải Golden Disc Awards lần thứ 41.",
+   "tieu_de": "HIEUTHUHAI đại diện Việt Nam tham dự Golden Disc Awards lần thứ 41",
+   "vi_sao": "Nam rapper Gen Z là nghệ sĩ Việt duy nhất đứng chung sân khấu với dàn sao Hàn đình đám như CORTIS, Hwasa tại đại nhạc hội tổ chức ở Hà Nội.",
    "link": "https://tuoitre.vn/hieuthuhai-chung-san-khau-cung-cortis-hwasa-va-loat-sao-han-thang-1-2027-100261207184009657.htm",
    "nguon": "Tuổi Trẻ",
    "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/7/60528717613419902710615344379344059046938663n-17966434713562121970668-237-189-972-1365-crop-17966464996531161751791.jpg"
+  },
+  {
+   "tieu_de": "Bán kết MGI All Stars gây tranh cãi vì điểm số của giám khảo Omar Harfouch",
+   "vi_sao": "Giám khảo Omar Harfouch liên tục đưa ra những điểm số cực thấp khác biệt so với dàn giám khảo, khiến đại diện Việt Nam Bùi Lý Thiên Hương nhận về điểm 3.",
+   "link": "https://tuoitre.vn/ban-ket-mgi-all-stars-omar-harfouch-tiep-tuc-gay-tranh-cai-vi-cham-diem-thap-thien-huong-3-diem-100261209020614864.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/9/29807-1796775873476469849877-51-521-734-1614-crop-17967759204491957693640.png"
   }
  ],
  "dang_hot": [
   {
-   "ten": "Khả Như - Huỳnh Phương",
-   "vi_sao": "Báo tin vui sắp đón con đầu lòng sau màn cầu hôn gây chú ý."
+   "ten": "Bi Max",
+   "vi_sao": "Trở thành tâm điểm chú ý với đám cưới ngập tràn quà khủng gồm vàng, sổ đỏ và tiền mặt."
   },
   {
-   "ten": "Đào Tố Loan",
-   "vi_sao": "Vinh dự diễn vai chính Tosca trên sân khấu nhà hát opera lớn nhất Belarus."
+   "ten": "Khả Như",
+   "vi_sao": "Báo tin vui chuẩn bị đón con đầu lòng cùng bạn trai Huỳnh Phương."
+  },
+  {
+   "ten": "NSND Công Lý",
+   "vi_sao": "Được công chúng và khán giả lo lắng theo dõi sức khỏe sau nghi vấn nguy cơ viêm tụy cấp."
   },
   {
    "ten": "HIEUTHUHAI",
-   "vi_sao": "Được xướng tên là đại diện Việt Nam duy nhất xuất hiện tại Golden Disc Awards 2027."
+   "vi_sao": "Nghệ sĩ Việt duy nhất góp mặt trong dàn lineup Golden Disc Awards lần thứ 41."
   },
   {
-   "ten": "Thu Trang - Tiến Luật",
-   "vi_sao": "Chia sẻ về biến cố tai nạn nghiêm trọng và sự chăm sóc tận tâm của ông xã."
+   "ten": "Bùi Lý Thiên Hương",
+   "vi_sao": "Gây xôn xao dư luận khi nhận điểm số thấp bất thường từ một giám khảo tại bán kết MGI All Stars."
   }
  ],
  "sap_dien_ra": [
   {
-   "khi_nao": "Tối nay",
-   "su_kien": "Nghệ sĩ violin Manami Ito biểu diễn tại Lễ trao giải VinFuture 2026 ở Nhà hát Hồ Gươm, Hà Nội.",
-   "link": "https://tuoitre.vn/manami-ito-dien-tai-vinfuture-toi-nay-nghe-si-choi-violin-bang-canh-tay-gia-10026120414294335.htm"
-  },
-  {
-   "khi_nao": "Cuối năm 2026",
-   "su_kien": "Đại nhạc hội V Concert lần đầu tiên tổ chức tại TP.HCM sau mùa đầu thành công ở Hà Nội.",
-   "link": "https://tuoitre.vn/v-concert-2026-lan-dau-to-chuc-tai-tphcm-100261205081458441.htm"
+   "khi_nao": "Tháng 1-2027",
+   "su_kien": "Golden Disc Awards lần thứ 41 diễn ra tại Hà Nội với sự tham gia của HIEUTHUHAI cùng dàn sao K-pop",
+   "link": "https://tuoitre.vn/hieuthuhai-chung-san-khau-cung-cortis-hwasa-va-loat-sao-han-thang-1-2027-100261207184009657.htm"
   },
   {
    "khi_nao": "Năm 2027",
-   "su_kien": "Công ty Blooming Sky của 'phù thủy K-pop' Lee Soo Man tổ chức 3 đại nhạc hội tại tỉnh Gia Lai.",
+   "su_kien": "Công ty Blooming Sky của Lee Soo Man tổ chức 3 đại nhạc hội tại tỉnh Gia Lai",
    "link": "https://tuoitre.vn/phu-thuy-k-pop-lee-soo-man-lam-dai-nhac-hoi-tai-viet-nam-100261205175555135.htm"
   }
  ],
- "generated_at": "2026-12-08T16:35:50.660356+00:00",
- "brewed_at": "2026-12-08T04:17:27.363427+00:00"
+ "generated_at": "2026-12-09T02:33:15.420585+00:00",
+ "brewed_at": "2026-12-09T02:33:15.420585+00:00"
 }
