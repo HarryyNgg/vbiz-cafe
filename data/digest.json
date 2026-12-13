@@ -1,90 +1,60 @@
 {
- "tieu_diem": "Showbiz Việt bùng nổ thông tin ca sĩ Tăng Duy Tân chính thức cầu hôn Bích Phương tại Tây Tạng sau khoảng thời gian hẹn hò kín tiếng. Ở mảng chương trình và cuộc thi, Võ Hạ Trâm dừng chân lộ diện tại \"Ca sĩ mặt nạ\", trong khi Sơn Ngọc Hậu và Đoàn Thúy Vy sẽ đại diện Việt Nam tham dự Miss & Mister Celebrity International 2026. Bên cạnh đó, diễn viên Quốc Cường gây chú ý với tạo hình béo phì lạ lẫm và hé lộ việc nhờ Tăng Thanh Hà động viên nên anh không bỏ vai.",
+ "tieu_diem": "Vbiz hôm nay ngập tràn sắc hồng với màn cầu hôn giữa núi tuyết Tây Tạng đầy xúc động của Tăng Duy Tân dành cho Bích Phương. Bên cạnh đó, làng giải trí cũng đón nhận tin vui khi Khả Ngân sinh con gái đầu lòng và Nhan Phúc Vinh gửi lời chúc mừng. Các sân khấu âm nhạc cuối tuần và đường đua phim ảnh cũng đang cực kỳ sôi động.",
  "tin_chinh": [
   {
-   "tieu_de": "Bùi Lý Thiên Hương nhận điểm 1 ngỡ ngàng tại bán kết MGI All Stars",
-   "vi_sao": "Giám khảo Omar Harfouch tiếp tục gây tranh cãi khi cho đại diện Việt Nam điểm số cực thấp, khiến fan hâm mộ vừa bất ngờ vừa tràn vào khuyên cô nên dừng cuộc chơi.",
-   "link": "https://tuoitre.vn/mgi-all-stars-bui-ly-thien-huong-nhan-1-diem-khan-gia-dong-vien-khoi-can-thi-nua-dau-chi-dep-roi-100261210062134493.htm",
-   "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/9/93312343943265658976355574424115891851039295n-1-1796858025143472330634-124-0-978-1366-crop-1796858089336935876145.jpg"
-  },
-  {
-   "tieu_de": "V Concert miễn phí vé cho 30.000 khán giả tại TP.HCM",
-   "vi_sao": "Đêm nhạc quy tụ dàn nghệ sĩ cực hot như Hồ Ngọc Hà, HIEUTHUHAI, Phương Mỹ Chi hứa hẹn bùng nổ sân khấu tại quảng trường Tam Thắng.",
-   "link": "https://tuoitre.vn/v-concert-mien-phi-ve-quy-tu-20-nghe-si-nhu-ho-ngoc-ha-hieuthuhai-phuong-my-chi-100261210123841699.htm",
-   "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/base64-17547795599451069990429-17968805876591744229359-35-105-989-1631-crop-1796880723568300270112.jpeg"
-  },
-  {
-   "tieu_de": "Nam ca sĩ sở hữu bản hit quốc dân qua đời vì biến chứng tim mạch",
-   "vi_sao": "Thông tin nam ca sĩ trút hơi thở cuối cùng vào sáng 11/12 khiến đồng nghiệp xót xa khi trước đó anh vẫn duy trì lịch biểu diễn bình thường.",
-   "link": "https://kenh14.vn/nam-ca-si-co-ban-hit-quoc-dan-vua-qua-doi-trong-sang-11-12-vi-bien-chung-tim-mach-215261212075758726.chn",
+   "tieu_de": "Khả Ngân sinh con gái đầu lòng",
+   "vi_sao": "Nữ diễn viên vừa vượt cạn thành công và luôn có Nhan Phúc Vinh đồng hành trong suốt hành trình.",
+   "link": "https://kenh14.vn/kha-ngan-sinh-con-gai-dau-long-215261213195509158.chn",
    "nguon": "Kenh14",
-   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/ca8-1797037000744264330156-402-0-1402-1600-crop-17970370056691129045602.jpg"
+   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/13/93841263711075398156628311315159980938544933n-1797166429206-17971664305211650979290-212-0-812-960-crop-17971664753111215200597.jpeg"
   },
   {
-   "tieu_de": "Giao thừa 2027 tiếp tục vắng bóng Táo quân VTV",
-   "vi_sao": "Chương trình 'Gặp nhau cuối năm - Táo quân' được xác nhận không phát sóng vào đêm giao thừa Tết Đinh Mùi, trong khi Táo Xuân Vĩnh Long đã bắt đầu sản xuất.",
-   "link": "https://tuoitre.vn/giao-thua-2027-khong-co-tao-quan-vtv-tao-xuan-vinh-long-bat-dau-san-xuat-100261211155037238.htm",
+   "tieu_de": "Ca sĩ mặt nạ: Võ Hạ Trâm lộ diện là Cô Sao, Báo Berry giữ phong độ",
+   "vi_sao": "Màn lộ diện của Võ Hạ Trâm cùng những chia sẻ bất ngờ về dự định tương lai thu hút sự chú ý của người xem.",
+   "link": "https://vietnamnet.vn/ca-si-mat-na-vo-ha-tram-lo-dien-bao-berry-giu-phong-do-2584682.html",
+   "nguon": "Vietnamnet",
+   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/13/ca-si-mat-na-vo-ha-tram-lo-dien-la-co-sao-bao-berry-giu-phong-do-981.gif?width=0&s=wbiumExcxOGepZZZenBMMA"
+  },
+  {
+   "tieu_de": "Ngu Thư Hân 'đụng độ' đầm phượng hoàng với Ngọc Châu: Ai khí chất hơn?",
+   "vi_sao": "Màn diện chung thiết kế đầm nhung thêu phượng hoàng tạo nên sự so sánh thú vị giữa mỹ nhân Hoa ngữ và hoa hậu Việt.",
+   "link": "https://tuoitre.vn/ngu-thu-han-dung-do-dam-phuong-hoang-voi-ngoc-chau-ai-khi-chat-hon-100261213123123074.htm",
    "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/11/d3cf688b-c66e-4361-bba0-d48af6518937-17381987709481420194378-0-0-387-620-crop-17969789923401786669143-25-0-387-579-crop-17969868236901474330523.jpeg"
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/13/damphuonghoang-1797141103026951810410.jpg"
   },
   {
-   "tieu_de": "Khánh Vân cập nhật tình hình điều trị mới nhất của Hậu Hoàng",
-   "vi_sao": "Nữ diễn viên trực tiếp đến thăm bạn thân và thông báo Hậu Hoàng vẫn đang trong quá trình tích cực điều trị bệnh.",
-   "link": "https://kenh14.vn/dien-vien-khanh-van-cap-nhat-tinh-trang-dieu-tri-moi-nhat-cua-hau-hoang-215261212073658984.chn",
-   "nguon": "Kenh14",
-   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797035604498-1797035605190258304886.gif"
-  },
-  {
-   "tieu_de": "Nam Em đăng tin tuyển trợ lý ở chung với điều kiện lạ",
-   "vi_sao": "Người đẹp đưa ra mức lương 10 triệu đồng cùng các tiêu chuẩn khắt khe như nữ tuổi Mùi, 'giỏi chịu đựng' và tuyệt đối không nhiều chuyện.",
-   "link": "https://kenh14.vn/nam-em-tuyen-tro-ly-song-chung-la-nu-tuoi-mui-gioi-chiu-dung-va-khong-duoc-nhieu-chuyen-215261212072805014.chn",
-   "nguon": "Kenh14",
-   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/12/avatar1797035066191-179703506648636930627.jpg"
-  },
-  {
-   "tieu_de": "Tập truyện của Nguyễn Ngọc Tư được bán bản quyền sang Trung Quốc",
-   "vi_sao": "Tác phẩm 'Cố định một đám mây' của nữ nhà văn xuất sắc bán bản quyền tiếng Trung và dự kiến phát hành tới độc giả nước bạn vào năm 2027.",
-   "link": "https://vnexpress.net/truyen-nguyen-ngoc-tu-duoc-ban-ban-quyen-sang-trung-quoc-5153899.html",
-   "nguon": "VnExpress",
-   "anh": "https://vcdn1-giaitri.vnecdn.net/2026/12/08/co-dinh-mot-dam-may-1796733023-1369-1796733131.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6yCHKtbZBk9bDL1QrmfT7A"
+   "tieu_de": "Khánh Thi 'bắt tay' cùng Chí Anh đưa giải dancesport quốc tế về Việt Nam",
+   "vi_sao": "Hai tên tuổi lớn của làng dancesport Việt Nam cùng hợp tác tổ chức giải đấu quy tụ hơn 1.000 vận động viên.",
+   "link": "https://thanhnien.vn/khanh-thi-bat-tay-cung-chi-anh-dua-giai-dancesport-quoc-te-ve-viet-nam-185261213185911115.htm",
+   "nguon": "Thanh Niên",
+   "anh": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/13/phan-hien-49-17971627742861396642152-0-0-1280-2048-crop-1797163130405922563715.jpg"
   }
  ],
  "dang_hot": [
   {
-   "ten": "Bùi Lý Thiên Hương",
-   "vi_sao": "Đang là tâm điểm chú ý khi nhận điểm 1 đầy tranh cãi từ giám khảo Omar Harfouch tại MGI All Stars."
+   "ten": "Tăng Duy Tân - Bích Phương",
+   "vi_sao": "Công khai chuyện tình cảm 4 năm và chính thức cầu hôn thành công."
   },
   {
-   "ten": "Nam Em",
-   "vi_sao": "Gây xôn xao mạng xã hội với màn tuyển trợ lý sống chung kèm tiêu chí 'giỏi chịu đựng'."
-  },
-  {
-   "ten": "Hậu Hoàng",
-   "vi_sao": "Được công chúng quan tâm khi diễn viên Khánh Vân chia sẻ tình hình điều trị bệnh hiện tại."
-  },
-  {
-   "ten": "Táo Quân VTV",
-   "vi_sao": "Trở thành chủ đề thảo luận sôi nổi sau thông tin tiếp tục không phát sóng vào đêm Giao thừa 2027."
+   "ten": "Khả Ngân - Nhan Phúc Vinh",
+   "vi_sao": "Đón con gái đầu lòng và nhận được nhiều lời chúc phúc từ khán giả."
   },
   {
    "ten": "Steven Nguyễn",
-   "vi_sao": "Vừa tạm dẫn đầu bình chọn giải Mai Vàng 2026 nhưng lại đứng trước nguy cơ đứt chuỗi phim trăm tỷ do doanh thu hai dự án mới khiêm tốn."
+   "vi_sao": "Đứng trước nguy cơ đứt chuỗi phim trăm tỉ khi các dự án mới có doanh thu khiêm tốn."
+  },
+  {
+   "ten": "Võ Hạ Trâm",
+   "vi_sao": "Lộ diện tại Ca sĩ mặt nạ dưới lớp nhân vật Cô Sao và hé lộ dự định tương lai."
   }
  ],
  "sap_dien_ra": [
   {
-   "khi_nao": "14/12 - 21/12",
-   "su_kien": "Sơn Ngọc Hậu và Đoàn Thúy Vy đại diện Việt Nam tham dự Miss & Mister Celebrity International 2026 tại Malaysia",
-   "link": "https://tuoitre.vn/son-ngoc-hau-doan-thuy-vy-thi-miss-mister-celebrity-international-2026-10026121007011328.htm"
-  },
-  {
-   "khi_nao": "25/12 và 26/12",
-   "su_kien": "Liên hoan Âm nhạc quốc tế TP.HCM (Hò Dô 2026) tổ chức miễn phí tại đại lộ Lê Lợi và phố đi bộ Nguyễn Huệ",
+   "khi_nao": "25 và 26-12",
+   "su_kien": "Liên hoan Âm nhạc quốc tế TP.HCM (Hò Dô 2026) tổ chức miễn phí, dự kiến đón hơn 200.000 khán giả.",
    "link": "https://tuoitre.vn/ho-do-2026-to-chuc-mien-phi-ngay-25-va-26-12-du-kien-don-hon-200000-khan-gia-100261212000649802.htm"
   }
  ],
- "generated_at": "2026-12-12T23:59:22.980533+00:00",
- "brewed_at": "2026-12-12T07:39:47.742634+00:00"
+ "generated_at": "2026-12-13T13:15:39.498474+00:00",
+ "brewed_at": "2026-12-13T13:15:39.498474+00:00"
 }
