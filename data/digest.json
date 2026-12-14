@@ -1,60 +1,86 @@
 {
- "tieu_diem": "Vbiz hôm nay ngập tràn sắc hồng với màn cầu hôn giữa núi tuyết Tây Tạng đầy xúc động của Tăng Duy Tân dành cho Bích Phương. Bên cạnh đó, làng giải trí cũng đón nhận tin vui khi Khả Ngân sinh con gái đầu lòng và Nhan Phúc Vinh gửi lời chúc mừng. Các sân khấu âm nhạc cuối tuần và đường đua phim ảnh cũng đang cực kỳ sôi động.",
+ "tieu_diem": "Showbiz Việt hôm nay ngập tràn tin vui khi Tăng Duy Tân công khai quỳ gối cầu hôn Bích Phương giữa núi tuyết Tây Tạng, trong khi Khả Ngân và Nhan Phúc Vinh chính thức đón con gái đầu lòng sau 3 năm yêu kín tiếng. Ở mảng điện ảnh, bộ phim 'Trại giam hạnh phúc' gây chú ý khi cán mốc 300 tỉ đồng doanh thu. Ngược lại, thông tin đêm giao thừa 2027 tiếp tục vắng bóng Táo Quân VTV khiến không ít khán giả tiếc nuối.",
  "tin_chinh": [
   {
-   "tieu_de": "Khả Ngân sinh con gái đầu lòng",
-   "vi_sao": "Nữ diễn viên vừa vượt cạn thành công và luôn có Nhan Phúc Vinh đồng hành trong suốt hành trình.",
-   "link": "https://kenh14.vn/kha-ngan-sinh-con-gai-dau-long-215261213195509158.chn",
-   "nguon": "Kenh14",
-   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/13/93841263711075398156628311315159980938544933n-1797166429206-17971664305211650979290-212-0-812-960-crop-17971664753111215200597.jpeg"
-  },
-  {
-   "tieu_de": "Ca sĩ mặt nạ: Võ Hạ Trâm lộ diện là Cô Sao, Báo Berry giữ phong độ",
-   "vi_sao": "Màn lộ diện của Võ Hạ Trâm cùng những chia sẻ bất ngờ về dự định tương lai thu hút sự chú ý của người xem.",
-   "link": "https://vietnamnet.vn/ca-si-mat-na-vo-ha-tram-lo-dien-bao-berry-giu-phong-do-2584682.html",
-   "nguon": "Vietnamnet",
-   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/13/ca-si-mat-na-vo-ha-tram-lo-dien-la-co-sao-bao-berry-giu-phong-do-981.gif?width=0&s=wbiumExcxOGepZZZenBMMA"
-  },
-  {
-   "tieu_de": "Ngu Thư Hân 'đụng độ' đầm phượng hoàng với Ngọc Châu: Ai khí chất hơn?",
-   "vi_sao": "Màn diện chung thiết kế đầm nhung thêu phượng hoàng tạo nên sự so sánh thú vị giữa mỹ nhân Hoa ngữ và hoa hậu Việt.",
-   "link": "https://tuoitre.vn/ngu-thu-han-dung-do-dam-phuong-hoang-voi-ngoc-chau-ai-khi-chat-hon-100261213123123074.htm",
+   "tieu_de": "Tăng Duy Tân công khai quỳ gối cầu hôn Bích Phương ở Tây Tạng",
+   "vi_sao": "Nam ca sĩ gây sốt mạng xã hội khi tung ảnh trao nhẫn cho Bích Phương giữa núi tuyết, chính thức xác nhận chuyện tình cảm sau nhiều năm gắn bó.",
+   "link": "https://tuoitre.vn/tang-duy-tan-cau-hon-bich-phuong-sau-bao-ngay-co-gang-da-co-danh-phan-100261212213057705.htm",
    "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/13/damphuonghoang-1797141103026951810410.jpg"
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/12/93668300514966312192452554536020924832411975npng-1797085464525540785373-40-0-910-1392-crop-17970859075711172961604.jpg"
   },
   {
-   "tieu_de": "Khánh Thi 'bắt tay' cùng Chí Anh đưa giải dancesport quốc tế về Việt Nam",
-   "vi_sao": "Hai tên tuổi lớn của làng dancesport Việt Nam cùng hợp tác tổ chức giải đấu quy tụ hơn 1.000 vận động viên.",
-   "link": "https://thanhnien.vn/khanh-thi-bat-tay-cung-chi-anh-dua-giai-dancesport-quoc-te-ve-viet-nam-185261213185911115.htm",
-   "nguon": "Thanh Niên",
-   "anh": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/13/phan-hien-49-17971627742861396642152-0-0-1280-2048-crop-1797163130405922563715.jpg"
+   "tieu_de": "Khả Ngân và Nhan Phúc Vinh đón con gái đầu lòng",
+   "vi_sao": "Sau 3 năm hẹn hò kín tiếng, cặp đôi vỡ òa hạnh phúc khi chào đón 'công chúa nhỏ' ngay trong phòng sinh.",
+   "link": "https://tuoitre.vn/kha-ngan-nhan-phuc-vinh-don-cong-chua-nho-sau-3-nam-yeu-kin-tieng-100261213205601445.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/13/khangannhanphucvinhdoncondaulong-179716993217419493891-58-0-691-1013-crop-1797170331895173713886.jpg"
+  },
+  {
+   "tieu_de": "Phim 'Trại giam hạnh phúc' chính thức vượt mốc 300 tỉ đồng",
+   "vi_sao": "Tác phẩm xuất sắc vươn lên lọt top 3 phim ăn khách nhất phòng vé Việt năm 2026 nhờ sức hút bán vé bền bỉ.",
+   "link": "https://tuoitre.vn/trai-giam-hanh-phuc-vuot-300-ti-dong-100261213203615294.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/14/29884-17972067765831297147795-179-69-1280-1830-crop-1797206807347829476815-0-48-1031-1696-crop-1797206828910817440857.png"
+  },
+  {
+   "tieu_de": "Đêm giao thừa 2027 tiếp tục không có Táo quân VTV",
+   "vi_sao": "Nguồn tin từ VTV xác nhận chương trình Gặp nhau cuối năm tiếp tục vắng bóng, trong khi phía Vĩnh Long đã bắt đầu sản xuất Táo Xuân.",
+   "link": "https://tuoitre.vn/giao-thua-2027-khong-co-tao-quan-vtv-tao-xuan-vinh-long-bat-dau-san-xuat-100261211155037238.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/11/d3cf688b-c66e-4361-bba0-d48af6518937-17381987709481420194378-0-0-387-620-crop-17969789923401786669143-25-0-387-579-crop-17969868236901474330523.jpeg"
+  },
+  {
+   "tieu_de": "Soobin cùng dàn nghệ sĩ SpaceSpeakers bùng nổ trước 20.000 khán giả",
+   "vi_sao": "Đêm nhạc KOSMIK Live Concert 2026: HOMECOMING tại Hà Nội mang đến hơn 30 tiết mục hoành tráng cùng không gian đậm chất Hà Nội xưa.",
+   "link": "https://tuoitre.vn/soobin-va-anh-em-spacespeakers-ve-nha-don-20000-khan-gia-di-tiep-hanh-trinh-moi-100261213152959848.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/13/ban-sao-cua-d1571325-17971493942711948802495-320-508-1378-2201-crop-17971520495031339456037.jpg"
+  },
+  {
+   "tieu_de": "Võ Hạ Trâm dừng chân tại Ca sĩ mặt nạ, trải lòng về tâm nguyện xuất gia",
+   "vi_sao": "Sau màn lộ diện trong mascot Cô Sao, nữ ca sĩ nhận được nhiều sự chú ý khi chia sẻ về những dự định và tâm nguyện cá nhân.",
+   "link": "https://tuoitre.vn/vo-ha-tram-dung-chan-o-ca-si-mat-na-du-da-nghe-co-van-tu-tran-thanh-100261214093536284.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/14/93267221311508364910657388856856890678157477n-17972141643221925317130-259-0-1113-1366-crop-17972155203271780316277-153-186-753-1145-crop-17972160020971336682105.jpg"
+  },
+  {
+   "tieu_de": "Rầm rộ clip Hương Giang được cầu hôn tại Thái Lan",
+   "vi_sao": "Cộng đồng mạng đang xôn xao trước đoạn clip ghi lại khoảnh khắc một người đàn ông quỳ gối trao nhẫn cho Hương Giang.",
+   "link": "https://kenh14.vn/ram-ro-clip-huong-giang-duoc-cau-hon-o-thai-lan-215261214071256225.chn",
+   "nguon": "Kenh14",
+   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/14/avatar1797207027530-1797207028007333990617.gif"
   }
  ],
  "dang_hot": [
   {
-   "ten": "Tăng Duy Tân - Bích Phương",
-   "vi_sao": "Công khai chuyện tình cảm 4 năm và chính thức cầu hôn thành công."
+   "ten": "Tăng Duy Tân & Bích Phương",
+   "vi_sao": "Chiếm sóng mạng xã hội nhờ màn cầu hôn lãng mạn giữa khung cảnh núi tuyết Tây Tạng."
   },
   {
-   "ten": "Khả Ngân - Nhan Phúc Vinh",
-   "vi_sao": "Đón con gái đầu lòng và nhận được nhiều lời chúc phúc từ khán giả."
+   "ten": "Khả Ngân & Nhan Phúc Vinh",
+   "vi_sao": "Nhận vô số lời chúc phúc khi bất ngờ công khai thiên thần nhỏ sau 3 năm giấu kín chuyện tình cảm."
   },
   {
-   "ten": "Steven Nguyễn",
-   "vi_sao": "Đứng trước nguy cơ đứt chuỗi phim trăm tỉ khi các dự án mới có doanh thu khiêm tốn."
+   "ten": "Hương Giang",
+   "vi_sao": "Trở thành tâm điểm bàn tán với đoạn video quỳ gối trao nhẫn lãng mạn ở Thái Lan."
   },
   {
    "ten": "Võ Hạ Trâm",
-   "vi_sao": "Lộ diện tại Ca sĩ mặt nạ dưới lớp nhân vật Cô Sao và hé lộ dự định tương lai."
+   "vi_sao": "Gây xúc động khi chia sẻ về tâm nguyện xuất gia ngay sau khi tháo mặt nạ tại Ca sĩ mặt nạ."
   }
  ],
  "sap_dien_ra": [
   {
    "khi_nao": "25 và 26-12",
-   "su_kien": "Liên hoan Âm nhạc quốc tế TP.HCM (Hò Dô 2026) tổ chức miễn phí, dự kiến đón hơn 200.000 khán giả.",
+   "su_kien": "Liên hoan Âm nhạc quốc tế TP.HCM (Hò Dô 2026) diễn ra miễn phí tại đại lộ Lê Lợi và phố đi bộ Nguyễn Huệ.",
    "link": "https://tuoitre.vn/ho-do-2026-to-chuc-mien-phi-ngay-25-va-26-12-du-kien-don-hon-200000-khan-gia-100261212000649802.htm"
+  },
+  {
+   "khi_nao": "tháng 3/2027",
+   "su_kien": "Đêm diễn World Ballet Superstars - Vietnam Gala 2027 quy tụ các ngôi sao ballet hàng đầu thế giới tới Việt Nam.",
+   "link": "https://vietnamnet.vn/dan-sao-ballet-hang-dau-the-gioi-den-viet-nam-bieu-dien-2584914.html"
   }
  ],
- "generated_at": "2026-12-13T13:15:39.498474+00:00",
- "brewed_at": "2026-12-13T13:15:39.498474+00:00"
+ "generated_at": "2026-12-14T05:01:00.825294+00:00",
+ "brewed_at": "2026-12-14T05:01:00.825294+00:00"
 }
