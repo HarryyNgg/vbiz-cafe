@@ -1,90 +1,85 @@
 {
- "tieu_diem": "Showbiz Việt đang xôn xao trước thông tin ca sĩ Hoài Lâm thông báo kết thúc hôn nhân chỉ sau hai tháng cưới, trong khi phía vợ anh cho biết mâu thuẫn có thể giải quyết. Bên cạnh đó, ca sĩ Khánh Phương thu hút sự chú ý khi xuất hiện tại phiên tòa xét xử vụ án Nhật Nam sau khi vợ bị bắt. Ngoài ra, MC Huyền Trang và cầu thủ Phạm Đức Huy vừa chào đón con gái đầu lòng vào ngày 16/12, còn BTC Hoa hậu Du lịch Dân tộc Việt Nam 2025 đã rút thông báo thu hồi danh hiệu Á hậu 1 của Trần Thụy Thúy Tiên.",
+ "tieu_diem": "Showbiz Việt những ngày qua ngập tràn tin hỷ xen lẫn biến động bất ngờ. Đáng chú ý nhất là màn cầu hôn lãng mạn của Tăng Duy Tân dành cho Bích Phương tại Tây Tạng, cùng tin vui Khả Ngân và Nhan Phúc Vinh đón con gái đầu lòng. Ở chiều ngược lại, Hoài Lâm gây hoang mang khi thông báo 'kết thúc' với bà xã chỉ sau 2 tháng cưới, còn Sơn Tùng M-TP thì khiến fan ngỡ ngàng khi bất ngờ 'đánh úp' tại lễ hội âm nhạc Tomorrowland Thailand.",
  "tin_chinh": [
   {
-   "tieu_de": "Hoài Lâm thông báo kết thúc hôn nhân với vợ kém 9 tuổi sau 2 tháng cưới",
-   "vi_sao": "Chỉ hơn 71 ngày sau đám cưới tại Vĩnh Long, nam ca sĩ bất ngờ đăng tải thông tin khép lại cuộc hôn nhân với Ngọc Trinh, khiến dư luận không khỏi ngỡ ngàng.",
-   "link": "https://kenh14.vn/cuoc-hon-nhan-chong-vanh-cua-hoai-lam-va-vo-thang-9-cong-khai-sau-71-ngay-da-thong-bao-chia-tay-215261216002217188.chn",
-   "nguon": "Kenh14",
-   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/16/avatar1797386118819-1797386120609649939573-0-65-419-735-crop-17973861459831627286403.jpg"
-  },
-  {
-   "tieu_de": "Tăng Duy Tân quỳ gối cầu hôn Bích Phương tại Tây Tạng",
-   "vi_sao": "Khoảnh khắc trao nhẫn lãng mạn giữa núi tuyết đã chính thức khép lại hành trình hẹn hò kín tiếng nhiều năm của cặp đôi, thu hút lượng tương tác 'khủng'.",
+   "tieu_de": "Tăng Duy Tân chính thức cầu hôn Bích Phương tại núi tuyết Tây Tạng",
+   "vi_sao": "Nam ca sĩ gây sốt khi công khai khoảnh khắc quỳ gối trao nhẫn và rạng rỡ dắt Bích Phương đi sự kiện chung sau chặng đường hẹn hò nhiều năm.",
    "link": "https://tuoitre.vn/tang-duy-tan-cau-hon-bich-phuong-sau-bao-ngay-co-gang-da-co-danh-phan-100261212213057705.htm",
    "nguon": "Tuổi Trẻ",
    "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/12/93668300514966312192452554536020924832411975npng-1797085464525540785373-40-0-910-1392-crop-17970859075711172961604.jpg"
   },
   {
-   "tieu_de": "Khả Ngân và Nhan Phúc Vinh chào đón con gái đầu lòng",
-   "vi_sao": "Sau 3 năm yêu nhau không công khai, cặp đôi đã đón 'công chúa nhỏ' tại TP.HCM và nhận được nhiều sự chúc mừng từ bạn bè đồng nghiệp.",
+   "tieu_de": "Khả Ngân và Nhan Phúc Vinh đón con gái đầu lòng",
+   "vi_sao": "Cặp đôi khiến người hâm mộ bất ngờ và xúc động khi thông báo đón 'công chúa nhỏ' tại TP.HCM, khép lại 3 năm yêu kín tiếng.",
    "link": "https://tuoitre.vn/kha-ngan-nhan-phuc-vinh-don-cong-chua-nho-sau-3-nam-yeu-kin-tieng-100261213205601445.htm",
    "nguon": "Tuổi Trẻ",
    "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/13/khangannhanphucvinhdoncondaulong-179716993217419493891-58-0-691-1013-crop-1797170331895173713886.jpg"
   },
   {
-   "tieu_de": "Sơn Tùng M-TP bất ngờ xuất hiện tại Tomorrowland Thailand 2026",
-   "vi_sao": "Giấu kín lịch trình đến phút chót, nam ca sĩ đứng chung sân khấu với DJ Lost Frequencies và thể hiện bản hit 'Come My Way' khiến fan ngỡ ngàng.",
+   "tieu_de": "Sơn Tùng M-TP bất ngờ 'đánh úp' tại Tomorrowland Thailand",
+   "vi_sao": "Giữ kín lịch trình đến phút chót, Sơn Tùng M-TP khiến khán giả ngỡ ngàng khi xuất hiện trình diễn ca khúc Come My Way cùng DJ Lost Frequencies.",
    "link": "https://tuoitre.vn/son-tung-m-tp-mang-come-my-way-den-tomorrowland-thailand-sao-sep-giau-ky-the-10026121410243637.htm",
    "nguon": "Tuổi Trẻ",
    "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/14/son-tung-mtp-come-my-way-edit-17972217434091102681233-219-219-1682-2560-crop-1797221831121810940961.png"
   },
   {
-   "tieu_de": "Giao thừa Tết Đinh Mùi 2027 tiếp tục không có Táo Quân VTV",
-   "vi_sao": "Chương trình Gặp nhau cuối năm tiếp tục vắng bóng trên sóng VTV vào đêm Giao thừa tới, trong khi đài Vĩnh Long đã bắt đầu sản xuất Táo Xuân.",
-   "link": "https://tuoitre.vn/giao-thua-2027-khong-co-tao-quan-vtv-tao-xuan-vinh-long-bat-dau-san-xuat-100261211155037238.htm",
+   "tieu_de": "Hoài Lâm bất ngờ thông báo 'kết thúc' với bà xã sau 2 tháng cưới",
+   "vi_sao": "Chỉ 2 tháng sau đám cưới miệt vườn tại Vĩnh Long, động thái tuyên bố dừng lại của nam ca sĩ làm dư luận và cả mẹ ruột anh vô cùng hoang mang.",
+   "link": "https://tuoitre.vn/hoai-lam-thong-bao-ket-thuc-voi-ngoc-trinh-sau-2-thang-cuoi-me-ruot-noi-gi-100261216072235842.htm",
    "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/11/d3cf688b-c66e-4361-bba0-d48af6518937-17381987709481420194378-0-0-387-620-crop-17969789923401786669143-25-0-387-579-crop-17969868236901474330523.jpeg"
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/16/83680726410770100386568978586462183304590769n-2-17973802674862079682540-68-0-1028-1536-crop-1797380781478654304399.jpg"
   },
   {
-   "tieu_de": "Cảnh đám cưới của Duy Hưng và Huyền Lizzie gây sốt màn ảnh",
-   "vi_sao": "Hình ảnh ngày vui của hai nhân vật trong phim 'Căn nhà không mái che' nhận được sự yêu thích lớn, giúp vai diễn anh tài xế của Duy Hưng thêm đắt show tình cảm từ khán giả.",
-   "link": "https://znews.vn/canh-dam-cuoi-gay-sot-cua-huyen-lizzie-va-duy-hung-post1703790.html",
-   "nguon": "Znews",
-   "anh": "https://photo.znews.vn/w660/Uploaded/qfssu/2026_12_16/938633861_122146892865471452_3138555681390806571_n_1.jpg"
+   "tieu_de": "BTC bất ngờ rút thông báo thu hồi danh hiệu Á hậu của Trần Thụy Thúy Tiên",
+   "vi_sao": "Sau khi Á hậu 1 Hoa hậu Du lịch Dân tộc Việt Nam tuyên bố tự nguyện trả lại vương miện vì hợp đồng không cấm nhận việc ngoài, phía BTC đã rút lại quyết định thu hồi.",
+   "link": "https://tuoitre.vn/vu-a-hau-tran-thuy-thuy-tien-ban-to-chuc-bat-ngo-rut-thong-bao-thu-hoi-danh-hieu-100261216171606875.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/16/66796975816372446439910307122572171888566829n-17974151915231608923591-27-0-881-1366-crop-17974159970421719988234.jpg"
   },
   {
-   "tieu_de": "Avengers: Doomsday lập kỷ lục doanh thu vé đặt trước tại Việt Nam",
-   "vi_sao": "Với hơn 33 tỉ đồng tiền vé đặt trước, bom tấn Marvel đã vượt qua 'Thanh gươm diệt quỷ' để trở thành phim có doanh thu bán vé trước cao nhất lịch sử phòng vé Việt.",
-   "link": "https://tuoitre.vn/avengers-doomsday-pha-ky-luc-thanh-guom-diet-quy-tai-phong-ve-viet-100261216092149938.htm",
+   "tieu_de": "SpaceSpeakers bùng nổ với concert KOSMIK 2026: HOMECOMING",
+   "vi_sao": "Soobin cùng các anh em SpaceSpeakers đã chiêu đãi hơn 20.000 khán giả tại Hà Nội một đêm nhạc thăng hoa với hơn 30 tiết mục công phu.",
+   "link": "https://tuoitre.vn/soobin-va-anh-em-spacespeakers-ve-nha-don-20000-khan-gia-di-tiep-hanh-trinh-moi-100261213152959848.htm",
    "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/16/doctor-doom-avengers-doomsday-poster-1797387436186463767606-0-80-900-1520-crop-17973874469381402207935.jpg"
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/13/ban-sao-cua-d1571325-17971493942711948802495-320-508-1378-2201-crop-17971520495031339456037.jpg"
+  },
+  {
+   "tieu_de": "Loạt web drama giang hồ của nghệ sĩ Việt lặng lẽ 'bốc hơi' khỏi YouTube",
+   "vi_sao": "Các phim ngắn triệu view như Trật tự mới, Phúc cọp, Thập tứ cô nương của Việt Hương, Ưng Hoàng Phúc, Nam Thư đồng loạt bị ẩn giữa thời điểm nội dung mạng bị siết chặt.",
+   "link": "https://tuoitre.vn/viet-huong-ung-hoang-phuc-nam-thu-lang-le-an-loat-web-drama-giang-ho-100261216094051409.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/16/phim-giang-ho-17973927653791436819938.png"
   }
  ],
  "dang_hot": [
   {
-   "ten": "Hoài Lâm",
-   "vi_sao": "Thành tâm điểm chú ý khi tuyên bố kết thúc cuộc hôn nhân với bà xã kém 9 tuổi chỉ sau vài tháng về chung một nhà."
-  },
-  {
    "ten": "Tăng Duy Tân & Bích Phương",
-   "vi_sao": "Gây bão mạng xã hội với màn cầu hôn ngọt ngào giữa núi tuyết Tây Tạng."
-  },
-  {
-   "ten": "Duy Hưng",
-   "vi_sao": "Được các khán giả nữ yêu mến nồng nhiệt qua vai tài xế Toản trong phim 'Căn nhà không mái che'."
+   "vi_sao": "Gây bão mạng xã hội với màn cầu hôn giữa núi tuyết Tây Tạng và lần đầu dắt tay nhau đi sự kiện."
   },
   {
    "ten": "Sơn Tùng M-TP",
-   "vi_sao": "Khiến cộng đồng mạng xôn xao vì màn xuất hiện 'đánh úp' đầy bất ngờ trên sân khấu đại lễ hội âm nhạc Tomorrowland Thailand."
+   "vi_sao": "Bất ngờ xuất hiện biểu diễn tại đại lễ hội âm nhạc Tomorrowland Thailand mà không báo trước."
+  },
+  {
+   "ten": "Hoài Lâm",
+   "vi_sao": "Trở thành tâm điểm chú ý sau tuyên bố 'kết thúc' với bà xã Ngọc Trinh chỉ sau 2 tháng kết hôn."
   },
   {
    "ten": "Khả Ngân & Nhan Phúc Vinh",
-   "vi_sao": "Nhận nhiều lời chúc mừng từ đồng nghiệp và người hâm mộ sau khi đón con gái đầu lòng."
+   "vi_sao": "Thu hút sự quan tâm lớn khi công khai đón con gái đầu lòng sau 3 năm yêu kín tiếng."
+  },
+  {
+   "ten": "Á hậu Trần Thụy Thúy Tiên",
+   "vi_sao": "Được nhắc tới nhiều qua ồn ào hủy/trả danh hiệu Á hậu 1 Hoa hậu Du lịch Dân tộc Việt Nam."
   }
  ],
  "sap_dien_ra": [
   {
-   "khi_nao": "25 và 26/12",
-   "su_kien": "Liên hoan Âm nhạc quốc tế TP.HCM (Hò Dô 2026) tổ chức miễn phí tại đại lộ Lê Lợi và phố đi bộ Nguyễn Huệ",
+   "khi_nao": "25/12 - 26/12/2026",
+   "su_kien": "Liên hoan Âm nhạc quốc tế TP.HCM lần thứ 6 (Hò Dô 2026) tổ chức miễn phí tại đại lộ Lê Lợi và phố đi bộ Nguyễn Huệ.",
    "link": "https://tuoitre.vn/ho-do-2026-to-chuc-mien-phi-ngay-25-va-26-12-du-kien-don-hon-200000-khan-gia-100261212000649802.htm"
-  },
-  {
-   "khi_nao": "18/12",
-   "su_kien": "Hai bom tấn Avengers: Doomsday và Dune 3 cùng ra rạp",
-   "link": "https://tuoitre.vn/rap-phim-my-chay-dua-don-sieu-bom-tan-kep-avengers-doomsday-va-dune-3-100261214101830973.htm"
   }
  ],
- "generated_at": "2026-12-16T18:53:21.793515+00:00",
- "brewed_at": "2026-12-16T08:02:43.742519+00:00"
+ "generated_at": "2026-12-17T00:55:28.792024+00:00",
+ "brewed_at": "2026-12-17T00:55:28.792024+00:00"
 }
