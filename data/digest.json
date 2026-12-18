@@ -1,85 +1,72 @@
 {
- "tieu_diem": "Showbiz Việt bàng hoàng trước tin Hậu Hoàng qua đời sau hơn 20 ngày thông báo mắc ung thư máu, khiến dàn nghệ sĩ như Trấn Thành, Diệu Nhi, Dương Hoàng Yến đồng loạt gửi lời tiễn biệt. Trong khi đó, các diễn viên Hứa Minh Đạt, Quách Ngọc Tuyên và Hiếu Hiền bất ngờ bị khởi tố, bắt tạm giam do vướng hành vi đưa hoặc sử dụng trái phép thông tin mạng. Ngoài ra, Á hậu Trần Thụy Thúy Tiên bị thu hồi danh hiệu, còn Sơn Tùng M-TP gây chú ý khi bất ngờ xuất hiện biểu diễn tại Tomorrowland Thailand.",
+ "tieu_diem": "Bản tin Vbiz Café sáng nay trĩu nặng niềm tiếc thương trước sự ra đi đột ngột của YouTuber Hậu Hoàng ở tuổi 32 sau thời gian ngắn chiến đấu với ung thư máu. Cùng lúc đó, giới giải trí chấn động trước thông tin loạt nghệ sĩ như Hứa Minh Đạt, Quách Ngọc Tuyên, Hiếu Hiền bị khởi tố, bắt tạm giam. Ở diễn biến khác, vụ tranh chấp di sản của cố NSƯT Vũ Linh đã có kết quả phúc thẩm, chia 70% cho Hồng Loan và 30% cho mẹ con nghệ sĩ Hồng Nhung.",
  "tin_chinh": [
   {
-   "tieu_de": "Tăng Duy Tân chính thức cầu hôn Bích Phương tại núi tuyết Tây Tạng",
-   "vi_sao": "Nam ca sĩ gây sốt khi công khai khoảnh khắc quỳ gối trao nhẫn và rạng rỡ dắt Bích Phương đi sự kiện chung sau chặng đường hẹn hò nhiều năm.",
-   "link": "https://tuoitre.vn/tang-duy-tan-cau-hon-bich-phuong-sau-bao-ngay-co-gang-da-co-danh-phan-100261212213057705.htm",
-   "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/12/93668300514966312192452554536020924832411975npng-1797085464525540785373-40-0-910-1392-crop-17970859075711172961604.jpg"
+   "tieu_de": "YouTuber Hậu Hoàng qua đời ở tuổi 32 vì ung thư máu",
+   "vi_sao": "Sự ra đi quá nhanh của cô gái luôn tràn đầy năng lượng tích cực khiến Trấn Thành, Diệu Nhi cùng đông đảo đồng nghiệp và khán giả bàng hoàng, xót xa.",
+   "link": "https://kenh14.vn/hau-hoang-qua-doi-sau-hon-20-ngay-thong-bao-mac-ung-thu-mau-215261218071500354.chn",
+   "nguon": "Kenh14",
+   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/18/93303701824294095241321699202195761603901416n-17975533392791506875721-86-0-1366-2048-crop-17975533435211504138761.jpeg"
   },
   {
-   "tieu_de": "Khả Ngân và Nhan Phúc Vinh đón con gái đầu lòng",
-   "vi_sao": "Cặp đôi khiến người hâm mộ bất ngờ và xúc động khi thông báo đón 'công chúa nhỏ' tại TP.HCM, khép lại 3 năm yêu kín tiếng.",
-   "link": "https://tuoitre.vn/kha-ngan-nhan-phuc-vinh-don-cong-chua-nho-sau-3-nam-yeu-kin-tieng-100261213205601445.htm",
-   "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/13/khangannhanphucvinhdoncondaulong-179716993217419493891-58-0-691-1013-crop-1797170331895173713886.jpg"
+   "tieu_de": "Hứa Minh Đạt, Quách Ngọc Tuyên, Hiếu Hiền và Lê Nam bị khởi tố",
+   "vi_sao": "8 đối tượng trong đó có các nam diễn viên quen thuộc trên màn ảnh bị khởi tố, bắt tạm giam do liên quan đến hành vi sử dụng trái phép thông tin mạng máy tính, viễn thông từ phim ca nhạc 'Bạn và Bè'.",
+   "link": "https://kenh14.vn/hua-minh-dat-quach-ngoc-tuyen-va-hieu-hien-bi-bat-vi-toi-gi-215261218092316794.chn",
+   "nguon": "Kenh14",
+   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/18/avatar1797560506360-1797560507418790415295.jpg"
   },
   {
-   "tieu_de": "Sơn Tùng M-TP bất ngờ 'đánh úp' tại Tomorrowland Thailand",
-   "vi_sao": "Giữ kín lịch trình đến phút chót, Sơn Tùng M-TP khiến khán giả ngỡ ngàng khi xuất hiện trình diễn ca khúc Come My Way cùng DJ Lost Frequencies.",
-   "link": "https://tuoitre.vn/son-tung-m-tp-mang-come-my-way-den-tomorrowland-thailand-sao-sep-giau-ky-the-10026121410243637.htm",
-   "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/14/son-tung-mtp-come-my-way-edit-17972217434091102681233-219-219-1682-2560-crop-1797221831121810940961.png"
+   "tieu_de": "Tòa phúc thẩm tuyên chia di sản cố NSƯT Vũ Linh: Hồng Loan nhận 70%",
+   "vi_sao": "Vụ tranh chấp tài sản gây chú ý dư luận suốt thời gian qua chính thức khép lại với quyết định Hồng Loan hưởng 70%, mẹ con bà Hồng Nhung nhận 30%.",
+   "link": "https://kenh14.vn/duoc-chia-lai-30-tai-san-nsut-vu-linh-nghe-si-hong-nhung-khoc-nuc-no-o-toa-215261218163726863.chn",
+   "nguon": "Kenh14",
+   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/18/avatar1797586402558-17975864034601791650689-11-0-211-320-crop-1797586491383980009177.gif"
   },
   {
-   "tieu_de": "Hoài Lâm bất ngờ thông báo 'kết thúc' với bà xã sau 2 tháng cưới",
-   "vi_sao": "Chỉ 2 tháng sau đám cưới miệt vườn tại Vĩnh Long, động thái tuyên bố dừng lại của nam ca sĩ làm dư luận và cả mẹ ruột anh vô cùng hoang mang.",
+   "tieu_de": "Hoài Lâm tuyên bố 'kết thúc' với bà xã kém 9 tuổi chỉ sau 2 tháng cưới",
+   "vi_sao": "Dòng trạng thái bất ngờ của giọng ca 'Hoa nở không màu' khiến công chúng xôn xao, trong khi mẹ ruột nam ca sĩ cũng cảm thấy hoang mang.",
    "link": "https://tuoitre.vn/hoai-lam-thong-bao-ket-thuc-voi-ngoc-trinh-sau-2-thang-cuoi-me-ruot-noi-gi-100261216072235842.htm",
    "nguon": "Tuổi Trẻ",
    "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/16/83680726410770100386568978586462183304590769n-2-17973802674862079682540-68-0-1028-1536-crop-1797380781478654304399.jpg"
   },
   {
-   "tieu_de": "BTC bất ngờ rút thông báo thu hồi danh hiệu Á hậu của Trần Thụy Thúy Tiên",
-   "vi_sao": "Sau khi Á hậu 1 Hoa hậu Du lịch Dân tộc Việt Nam tuyên bố tự nguyện trả lại vương miện vì hợp đồng không cấm nhận việc ngoài, phía BTC đã rút lại quyết định thu hồi.",
-   "link": "https://tuoitre.vn/vu-a-hau-tran-thuy-thuy-tien-ban-to-chuc-bat-ngo-rut-thong-bao-thu-hoi-danh-hieu-100261216171606875.htm",
+   "tieu_de": "Á hậu Trần Thụy Thúy Tiên chủ động trả lại danh hiệu, yêu cầu BTC xin lỗi",
+   "vi_sao": "Dù BTC Hoa hậu Du lịch Dân tộc Việt Nam bất ngờ rút thông báo thu hồi, Á hậu 1 vẫn quyết định trả sash và yêu cầu cải chính công khai.",
+   "link": "https://tuoitre.vn/tran-thuy-thuy-tien-yeu-cau-ban-to-chuc-hoa-hau-xin-loi-cai-chinh-cong-khai-100261217162910391.htm",
    "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/16/66796975816372446439910307122572171888566829n-17974151915231608923591-27-0-881-1366-crop-17974159970421719988234.jpg"
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/17/59095197715386488238506138977204832647093395n-17974994778861250788050-49-0-903-1366-crop-17974995919231104713201.jpg"
   },
   {
-   "tieu_de": "SpaceSpeakers bùng nổ với concert KOSMIK 2026: HOMECOMING",
-   "vi_sao": "Soobin cùng các anh em SpaceSpeakers đã chiêu đãi hơn 20.000 khán giả tại Hà Nội một đêm nhạc thăng hoa với hơn 30 tiết mục công phu.",
-   "link": "https://tuoitre.vn/soobin-va-anh-em-spacespeakers-ve-nha-don-20000-khan-gia-di-tiep-hanh-trinh-moi-100261213152959848.htm",
+   "tieu_de": "MC Quyền Linh lên tiếng về vụ công ty mang tên mình vướng hơn 665 tỉ hóa đơn khống",
+   "vi_sao": "Nam MC khẳng định không hùn vốn, không điều hành công ty này và gọi vụ việc là một bài học đắt giá trong đời.",
+   "link": "https://tuoitre.vn/quyen-linh-noi-gi-ve-vu-cong-ty-mang-ten-minh-vuong-hon-665-ti-dong-hoa-don-khong-100261217155621365.htm",
    "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/13/ban-sao-cua-d1571325-17971493942711948802495-320-508-1378-2201-crop-17971520495031339456037.jpg"
-  },
-  {
-   "tieu_de": "Loạt web drama giang hồ của nghệ sĩ Việt lặng lẽ 'bốc hơi' khỏi YouTube",
-   "vi_sao": "Các phim ngắn triệu view như Trật tự mới, Phúc cọp, Thập tứ cô nương của Việt Hương, Ưng Hoàng Phúc, Nam Thư đồng loạt bị ẩn giữa thời điểm nội dung mạng bị siết chặt.",
-   "link": "https://tuoitre.vn/viet-huong-ung-hoang-phuc-nam-thu-lang-le-an-loat-web-drama-giang-ho-100261216094051409.htm",
-   "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/16/phim-giang-ho-17973927653791436819938.png"
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/17/image-1761178555346954667485-80-115-838-1328-crop-1797501087300205748432.jpg"
   }
  ],
  "dang_hot": [
   {
-   "ten": "Tăng Duy Tân & Bích Phương",
-   "vi_sao": "Gây bão mạng xã hội với màn cầu hôn giữa núi tuyết Tây Tạng và lần đầu dắt tay nhau đi sự kiện."
+   "ten": "Hậu Hoàng",
+   "vi_sao": "Qua đời ở tuổi 32 sau thời gian ngắn phát hiện ung thư máu, khiến cả Vbiz tiếc thương."
   },
   {
-   "ten": "Sơn Tùng M-TP",
-   "vi_sao": "Bất ngờ xuất hiện biểu diễn tại đại lễ hội âm nhạc Tomorrowland Thailand mà không báo trước."
+   "ten": "Hứa Minh Đạt & Quách Ngọc Tuyên",
+   "vi_sao": "Nằm trong danh sách nghệ sĩ bị khởi tố, bắt tạm giam liên quan phim ca nhạc 'Bạn và Bè'."
+  },
+  {
+   "ten": "Hồng Loan - Hồng Nhung",
+   "vi_sao": "Được tuyên án phân chia di sản cố NSƯT Vũ Linh theo tỉ lệ 70% và 30%."
   },
   {
    "ten": "Hoài Lâm",
-   "vi_sao": "Trở thành tâm điểm chú ý sau tuyên bố 'kết thúc' với bà xã Ngọc Trinh chỉ sau 2 tháng kết hôn."
+   "vi_sao": "Gây ngỡ ngàng khi thông báo 'kết thúc' hôn nhân chỉ sau 2 tháng làm đám cưới."
   },
   {
-   "ten": "Khả Ngân & Nhan Phúc Vinh",
-   "vi_sao": "Thu hút sự quan tâm lớn khi công khai đón con gái đầu lòng sau 3 năm yêu kín tiếng."
-  },
-  {
-   "ten": "Á hậu Trần Thụy Thúy Tiên",
-   "vi_sao": "Được nhắc tới nhiều qua ồn ào hủy/trả danh hiệu Á hậu 1 Hoa hậu Du lịch Dân tộc Việt Nam."
+   "ten": "Trần Thụy Thúy Tiên",
+   "vi_sao": "Trở thành tâm điểm với màn đối đáp qua lại dứt khoát về vương miện Á hậu Du lịch Dân tộc Việt Nam."
   }
  ],
- "sap_dien_ra": [
-  {
-   "khi_nao": "25/12 - 26/12/2026",
-   "su_kien": "Liên hoan Âm nhạc quốc tế TP.HCM lần thứ 6 (Hò Dô 2026) tổ chức miễn phí tại đại lộ Lê Lợi và phố đi bộ Nguyễn Huệ.",
-   "link": "https://tuoitre.vn/ho-do-2026-to-chuc-mien-phi-ngay-25-va-26-12-du-kien-don-hon-200000-khan-gia-100261212000649802.htm"
-  }
- ],
- "generated_at": "2026-12-18T05:12:08.393759+00:00",
- "brewed_at": "2026-12-17T00:55:28.792024+00:00"
+ "sap_dien_ra": [],
+ "generated_at": "2026-12-18T11:13:55.614825+00:00",
+ "brewed_at": "2026-12-18T11:13:55.614825+00:00"
 }
