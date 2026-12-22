@@ -1,79 +1,61 @@
 {
- "tieu_diem": "Showbiz Việt ghi nhận nhiều thông tin đáng chú ý như ca sĩ Hà Anh Tuấn tổ chức concert \"Circus Of Friends\" kỷ niệm 20 năm ca hát, cùng tiệc kỷ niệm 10 năm ngày cưới của Trấn Thành và Hari Won. Bên cạnh đó, công chúng dành nhiều sự quan tâm trước thông tin các nghệ sĩ Hứa Minh Đạt, Quách Ngọc Tuyên, Hiếu Hiền và Lê Nam bị khởi tố. Ngoài ra, diễn viên Kim Nhã chia sẻ việc phát hiện mắc bệnh u não ác tính, trong khi Khả Ngân rạng rỡ khoe khoảnh khắc hạnh phúc bên con gái sau khi sinh.",
+ "tieu_diem": "Vbiz hôm nay rộn ràng với loạt tin tức đáng chú ý từ phòng vé đến các sân khấu cuối năm. Trong khi bom tấn ngoại tiếp tục khuấy đảo rạp Việt, các nghệ sĩ trong nước cũng tất bật chuẩn bị cho mùa lễ hội và các dự án âm nhạc mới. Cùng điểm qua những tin tức showbiz nóng hổi nhất trong bản tin sáng nay nhé!",
  "tin_chinh": [
   {
-   "tieu_de": "Tùng Dương chơi lớn làm concert 25 năm tại sân vận động Mỹ Đình",
-   "vi_sao": "Nam ca sĩ đánh dấu chặng đường 25 năm ca hát bằng đại nhạc hội hoành tráng giữa thời tiết 13 độ C tại Hà Nội.",
-   "link": "https://znews.vn/khoanh-khac-tung-duong-bung-no-o-concert-lon-nhat-su-nghiep-tai-san-my-dinh-post1704550.html",
-   "nguon": "Znews",
-   "anh": "https://photo.znews.vn/w660/Uploaded/qfssu/2026_12_20/abdm_1.jpg"
-  },
-  {
-   "tieu_de": "The Face Vietnam 2026 trao giải cho 2 quán quân, cô gái 1,48m gây sốt",
-   "vi_sao": "Trần Anh Thư trở thành quán quân có chiều cao khiêm tốn nhất lịch sử cuộc thi khi đăng quang cùng Phạm Bùi Hương Nguyên.",
-   "link": "https://thanhnien.vn/the-face-vietnam-co-hai-quan-quan-co-gai-cao-148-m-gay-sot-185261220102117018.htm",
-   "nguon": "Thanh Niên",
-   "anh": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/20/uan-quan-the-face-vietnam-2026-tran-anh-thu-va-huong-nguyen-tai-dem-chung-ket-the-face-vietnam-2026-1797736107803211885346-0-0-1600-2560-crop-17977368533531559811807.jpeg"
-  },
-  {
-   "tieu_de": "MC Quyền Linh lên tiếng về vụ công ty cũ vướng 665 tỷ đồng hóa đơn khống",
-   "vi_sao": "Quyền Linh khẳng định không hùn vốn hay điều hành công ty mang tên mình và gọi đây là bài học lớn trong đời.",
-   "link": "https://tuoitre.vn/quyen-linh-noi-gi-ve-vu-cong-ty-mang-ten-minh-vuong-hon-665-ti-dong-hoa-don-khong-100261217155621365.htm",
-   "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/17/image-1761178555346954667485-80-115-838-1328-crop-1797501087300205748432.jpg"
-  },
-  {
-   "tieu_de": "Phan Hiển và Thu Hương vô địch giải Showdance Latin thế giới 2026",
-   "vi_sao": "Cặp đôi dancesport xuất sắc giành ngôi vị cao nhất tại giải đấu thế giới diễn ra ở Ninh Bình.",
-   "link": "https://thanhnien.vn/phan-hien-cung-ban-nhay-thu-huong-vo-dich-tai-giai-showdance-latin-2026-18526122008500165.htm",
-   "nguon": "Thanh Niên",
-   "anh": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/20/65ca0fc83289b1d7e898-1797731232978155202693-0-0-1600-2560-crop-17977313822511821050236.jpg"
-  },
-  {
-   "tieu_de": "Đan Trường làm cố vấn, Hương Tràm lộ diện tại Ca sĩ mặt nạ",
-   "vi_sao": "Anh Bo Đan Trường lần đầu xuất hiện ở vai trò cố vấn, còn Hương Tràm gây bất ngờ khi ẩn mình sau mascot Hồng Lạc.",
-   "link": "https://vietnamnet.vn/ca-si-mat-na-dan-truong-xuat-hien-huong-tram-la-hong-lac-2586814.html",
+   "tieu_de": "Trấn Thành trêu Hari Won ở tiệc kỷ niệm 10 năm cưới: Anh không có gì ngoài tiền",
+   "vi_sao": "Khoảnh khắc hài hước và ngọt ngào của vợ chồng Trấn Thành - Hari Won trong tiệc kỷ niệm thu hút sự quan tâm lớn.",
+   "link": "https://vietnamnet.vn/tran-thanh-treu-hari-won-o-tiec-10-nam-cuoi-anh-khong-co-gi-ngoai-tien-2587388.html",
    "nguon": "Vietnamnet",
-   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/20/ca-si-mat-na-dan-truong-lan-dau-xuat-hienhuong-tram-la-mascot-hong-lac-469.gif?width=0&s=1PgQ_lRjuVSGHiD65vOOdw"
+   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/22/tran-thanh-treu-hari-won-o-tiec-ky-niem-10-nam-cuoi-anh-khong-co-gi-ngoai-tien-793.jpg?width=0&s=N_NWxPlyH1WSX3RuyBurdw"
   },
   {
-   "tieu_de": "Nhà sản xuất Gia đình Haha lên tiếng xin lỗi sau sự cố fan meeting",
-   "vi_sao": "Đơn vị sản xuất thừa nhận chủ quan và công khai xin lỗi dàn nghệ sĩ cùng người hâm mộ sau chương trình tại Hưng Yên.",
-   "link": "https://znews.vn/gia-dinh-haha-thua-nhan-chu-quan-xin-loi-5-nghe-si-khan-gia-post1704575.html",
-   "nguon": "Znews",
-   "anh": "https://photo.znews.vn/Uploaded/wpdhnwhnw/2026_12_20/converted_1_.gif"
-  },
-  {
-   "tieu_de": "Á hậu Trần Thụy Thúy Tiên chủ động trả lại vương miện, yêu cầu BTC xin lỗi",
-   "vi_sao": "Người đẹp cho biết hợp đồng không cấm nhận việc bên ngoài và gửi văn bản yêu cầu phía ban tổ chức cải chính công khai.",
-   "link": "https://tuoitre.vn/tran-thuy-thuy-tien-yeu-cau-ban-to-chuc-hoa-hau-xin-loi-cai-chinh-cong-khai-100261217162910391.htm",
+   "tieu_de": "TikToker cao 1,48m đăng quang The Face Vietnam 2026",
+   "vi_sao": "Kết quả bất ngờ khi một thí sinh có chiều cao khiêm tốn vượt qua các đối thủ để giành ngôi quán quân.",
+   "link": "https://tuoitre.vn/tiktoker-cao-148m-dang-quang-the-face-vietnam-2026-100261220071442749.htm",
    "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/17/59095197715386488238506138977204832647093395n-17974994778861250788050-49-0-903-1366-crop-17974995919231104713201.jpg"
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/20/n-quan-the-face-vietnam-2026-tran-anh-thu-va-huong-nguyen-tai-dem-chung-ket-the-face-vietnam-2026-1797725312929420009871-90-570-1075-2146-crop-1797725387464863344813.jpeg"
+  },
+  {
+   "tieu_de": "Mắc bệnh lạ là 'ca thứ 2 thế giới', Kim Nhã bác tin kêu gọi tiền",
+   "vi_sao": "Diễn viên Kim Nhã chính thức lên tiếng về tình trạng sức khỏe và làm rõ những tin đồn thất thiệt trên mạng xã hội.",
+   "link": "https://tuoitre.vn/mac-benh-la-la-ca-thu-2-the-gioi-kim-nha-bac-tin-keu-goi-tien-100261221083338959.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/21/kimnha-17978163202641701720756-120-133-837-1280-crop-17978169116581008158183.jpg"
+  },
+  {
+   "tieu_de": "Đan Trường làm cố vấn Ca sĩ mặt nạ, Trấn Thành xúc động khi Hồng Ngọc trở lại sân khấu",
+   "vi_sao": "Vòng bán kết chương trình mang đến nhiều cảm xúc với sự lộ diện của các giọng ca quen thuộc.",
+   "link": "https://tuoitre.vn/dan-truong-lam-co-van-ca-si-mat-na-tran-thanh-xuc-dong-khi-hong-ngoc-tro-lai-san-khau-100261220022028952.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/screenshot-2026-12-20-014131-179770589465311350293-41-61-430-684-crop-17977077091451203351296.png"
+  },
+  {
+   "tieu_de": "Bùi Công Nam bị bảng đập trúng đầu trong fanmeeting Quán nhà Haha",
+   "vi_sao": "Sự cố thời tiết tại sự kiện khiến người hâm mộ vô cùng lo lắng cho nam nghệ sĩ.",
+   "link": "https://tuoitre.vn/bui-cong-nam-bi-bang-dap-trung-dau-trong-fanmeeting-quan-nha-haha-100261220134901085.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/20/giphy-35-1797749812891430077713-60-0-360-480-crop-179774982870664372444.gif"
   }
  ],
  "dang_hot": [
   {
-   "ten": "Tùng Dương",
-   "vi_sao": "Tổ chức thành công liveshow khủng kỷ niệm 25 năm ca hát tại sân vận động Mỹ Đình."
+   "ten": "Trấn Thành - Hari Won",
+   "vi_sao": "Gây sốt với tiệc kỷ niệm 10 năm ngày cưới tại Nha Trang."
   },
   {
-   "ten": "Trần Anh Thư",
-   "vi_sao": "TikToker cao 1,48m gây bất ngờ khi đăng quang đồng Quán quân The Face Vietnam 2026."
+   "ten": "Hậu Hoàng",
+   "vi_sao": "Được fan gửi tên tới NASA và nhận nhiều tình cảm trong concert Sao nhập ngũ."
   },
   {
-   "ten": "Quyền Linh",
-   "vi_sao": "Phản hồi chính thức về vụ án hóa đơn khống liên quan đến công ty từng lấy tên mình."
+   "ten": "Kim Nhã",
+   "vi_sao": "Lên tiếng về căn bệnh lạ và bác bỏ tin đồn kêu gọi từ thiện."
   },
   {
-   "ten": "Phan Hiển - Thu Hương",
-   "vi_sao": "Giành chiến thắng tại Giải vô địch thế giới Showdance Latin 2026."
-  },
-  {
-   "ten": "Quốc Anh",
-   "vi_sao": "Lên tiếng phủ nhận tin đồn tình cảm với Hoa hậu Tiểu Vy trong chương trình Xin chào thứ Bảy."
+   "ten": "Thư Thor",
+   "vi_sao": "TikToker cao 1,48m bất ngờ đăng quang quán quân The Face Vietnam 2026."
   }
  ],
  "sap_dien_ra": [],
- "generated_at": "2026-12-21T22:33:35.593901+00:00",
- "brewed_at": "2026-12-20T04:51:10.573134+00:00"
+ "generated_at": "2026-12-22T03:52:45.164599+00:00",
+ "brewed_at": "2026-12-22T03:52:45.164599+00:00"
 }
