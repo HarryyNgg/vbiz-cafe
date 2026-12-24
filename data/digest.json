@@ -1,79 +1,90 @@
 {
- "tieu_diem": "Showbiz Việt vừa ghi nhận nhiều tin tức nổi bật khi Tăng Thanh Hà chính thức tái xuất màn ảnh sau 13 năm với vai Hoàng hậu Nam Phương, trong khi NSƯT Kim Tuyến vừa tốt nghiệp thủ khoa thạc sĩ tại Hà Nội. Trong khi đó, diễn viên Kim Nhã lên tiếng bác tin đồn kêu gọi quyên góp từ thiện khi mắc phải căn bệnh lạ được thông báo là 'ca thứ 2 thế giới'. Ngoài ra, nhiều MV và phim ca nhạc có yếu tố bạo lực của Jack, Hồ Quang Hiếu cùng một số nghệ sĩ khác đã bất ngờ biến mất khỏi kênh chính thức.",
+ "tieu_diem": "Chào buổi sáng Vbiz Café! Gác lại một năm 2026 với những cuộc đua phòng vé rực lửa và loạt concert 'đu' mệt nghỉ, showbiz hôm nay rộn ràng tin vui từ dàn nghệ sĩ trẻ cùng những dấu ấn học thuật đáng tự hào. Cùng điểm qua những góc nhỏ giải trí nóng hổi nhất trong ly cà phê sáng nay nhé!",
  "tin_chinh": [
   {
-   "tieu_de": "TikToker cao 1,48m đăng quang The Face Vietnam 2026",
-   "vi_sao": "Thư Thor vượt qua nhiều tranh luận về chiều cao khiêm tốn để đồng đăng quang cùng Phạm Bùi Hương Nguyên.",
-   "link": "https://tuoitre.vn/tiktoker-cao-148m-dang-quang-the-face-vietnam-2026-100261220071442749.htm",
+   "tieu_de": "Phim Việt thắng lớn năm 2026: Trại buôn người vượt Thỏ ơi!! của Trấn Thành",
+   "vi_sao": "Bức tranh phòng vé Việt Nam năm 2026 ngã ngũ với cú lội ngược dòng ngoạn mục của Trại buôn người.",
+   "link": "https://tuoitre.vn/phim-viet-thang-lon-nam-2026-tho-oi-cua-tran-thanh-doanh-thu-khung-van-ngam-ngui-hang-2-100261223101053191.htm",
    "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/20/n-quan-the-face-vietnam-2026-tran-anh-thu-va-huong-nguyen-tai-dem-chung-ket-the-face-vietnam-2026-1797725312929420009871-90-570-1075-2146-crop-1797725387464863344813.jpeg"
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/lyly1-15552923-1771248404-1771-9375-6742-1771248630-17979945129211878175087-0-68-658-1121-crop-17979952384851379381408.png"
   },
   {
-   "tieu_de": "Hoài Lâm liên tục ra nhạc mới sau thông báo 'kết thúc' với Ngọc Trinh",
-   "vi_sao": "Nam ca sĩ gây chú ý khi đăng liền 3 MV gồm pop R&B và rap lên kênh YouTube phụ với phong cách đời thường.",
-   "link": "https://tuoitre.vn/hoai-lam-lien-tuc-ra-nhac-sau-thong-bao-ket-thuc-voi-ngoc-trinh-10026121910563758.htm",
-   "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/anh-man-hinh-2026-12-19-luc-103958-1797651661657775806718-52-0-677-1000-crop-17976520245211021685148.jpg"
+   "tieu_de": "NSƯT Kim Tuyến tốt nghiệp thủ khoa thạc sĩ",
+   "vi_sao": "Tin vui học thuật từ làng phim khi NSƯT Kim Tuyến chính thức hoàn thành chương trình cao học.",
+   "link": "https://znews.vn/nsut-kim-tuyen-tot-nghiep-thu-khoa-thac-si-post1705496.html",
+   "nguon": "Znews",
+   "anh": "https://photo.znews.vn/w660/Uploaded/wpdhnwhnw/2026_12_23/nu_nhan_trong_anh_am_5321.jpg"
   },
   {
-   "tieu_de": "Diễn viên Kim Nhã lên tiếng về căn bệnh lạ và tin đồn quyên góp",
-   "vi_sao": "Kim Nhã làm rõ thông tin bệnh tình được thông báo là ca thứ 2 thế giới, đồng thời cảnh báo các tin giả mạo kêu gọi từ thiện.",
+   "tieu_de": "Hùng Huỳnh, HIEUTHUHAI, Quang Hùng MasterD vào top 100 gương mặt đẹp trai nhất thế giới",
+   "vi_sao": "Ba đại diện Vbiz xuất sắc góp mặt trong bảng xếp hạng uy tín toàn cầu của TC Candler.",
+   "link": "https://tuoitre.vn/hung-huynh-hieuthuhai-quang-hung-masterd-vao-top-100-guong-mat-dep-trai-nhat-the-gioi-100261223130106655.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/top25-17980051846711151059334.png"
+  },
+  {
+   "tieu_de": "Mắc bệnh lạ là 'ca thứ 2 thế giới', Kim Nhã bác tin kêu gọi tiền",
+   "vi_sao": "Diễn viên Kim Nhã lần đầu lên tiếng làm rõ về tình trạng sức khỏe và cảnh báo tin giả từ thiện.",
    "link": "https://tuoitre.vn/mac-benh-la-la-ca-thu-2-the-gioi-kim-nha-bac-tin-keu-goi-tien-100261221083338959.htm",
    "nguon": "Tuổi Trẻ",
    "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/21/kimnha-17978163202641701720756-120-133-837-1280-crop-17978169116581008158183.jpg"
   },
   {
-   "tieu_de": "Phương Mỹ Chi đưa Lễ hội Nghinh Ông lên sân khấu V Concert",
-   "vi_sao": "Nữ ca sĩ mang không khí nét văn hóa truyền thống của ngư dân Vũng Tàu vào không gian âm nhạc sôi động.",
-   "link": "https://tuoitre.vn/phuong-my-chi-dua-le-hoi-nghinh-ong-len-san-khau-huong-lan-xuat-hien-bat-ngo-o-v-concert-100261221055133149.htm",
+   "tieu_de": "Đỗ Cẩm Ly mang trang phục pháo hoa đến Miss Cosmo 2026, Ngọc Châu kỳ vọng top 2",
+   "vi_sao": "Đại diện Việt Nam chính thức mang thiết kế độc đáo và tinh thần quyết tâm đến đấu trường sắc đẹp quốc tế.",
+   "link": "https://tuoitre.vn/do-cam-ly-mang-trang-phuc-phao-hoa-den-miss-cosmo-2026-ngoc-chau-ky-vong-top-2-100261223213509974.htm",
    "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/20/4175df7fce3c4d62142d-17978046522571368040118-251-276-1382-2085-crop-1797810097491462166016.jpg"
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/dsc8129-17980358835511556635908-657-0-2257-2560-crop-17980362706541329023126.jpeg"
   },
   {
-   "tieu_de": "Bùi Công Nam gặp sự cố hy hữu tại fanmeeting",
-   "vi_sao": "Nam nhạc sĩ bị bảng sân khấu đập trúng đầu do gió lớn trong chương trình Quán nhà Haha khiến khán giả lo lắng.",
-   "link": "https://tuoitre.vn/bui-cong-nam-bi-bang-dap-trung-dau-trong-fanmeeting-quan-nha-haha-100261220134901085.htm",
-   "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/20/giphy-35-1797749812891430077713-60-0-360-480-crop-179774982870664372444.gif"
+   "tieu_de": "Ca sĩ Phạm Anh Khoa tuổi 41 thấm thía bài học cuộc đời, biết ơn bà xã không quay lưng",
+   "vi_sao": "Những chia sẻ đầy xúc động của nam ca sĩ về gia đình và người bạn đời sau nhiều thăng trầm.",
+   "link": "https://vietnamnet.vn/pham-anh-khoa-tuoi-41-biet-on-ba-xa-khong-quay-lung-2587928.html",
+   "nguon": "Vietnamnet",
+   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/23/ca-si-pham-anh-khoa-tuoi-41-tham-thia-bai-hoc-cuoc-doi-biet-on-ba-xa-khong-quay-lung-2793.jpg?width=0&s=fq6QkqSZDI-qr5UhaTTf0g"
   },
   {
-   "tieu_de": "Võ Hạ Trâm vừa hát vừa lo cho vũ công trên sân khấu",
-   "vi_sao": "Khi thể hiện bài hát Cánh chim tự do, Võ Hạ Trâm và khán giả đều hồi hộp vì đôi cánh múa của vũ công bị gió thổi chao đảo.",
-   "link": "https://tuoitre.vn/vo-ha-tram-hat-canh-chim-tu-do-khan-gia-lo-vu-cong-bay-theo-gio-100261222195449043.htm",
+   "tieu_de": "Jack, Hồ Quang Hiếu, Du Thiên đồng loạt ẩn MV, phim ca nhạc giang hồ?",
+   "vi_sao": "Động thái loạt nghệ sĩ ẩn các sản phẩm âm nhạc cũ giữa làn sóng siết chặt nội dung bạo lực.",
+   "link": "https://tuoitre.vn/jack-ho-quang-hieu-du-thien-dong-loat-an-mv-phim-ca-nhac-giang-ho-1002612230831015.htm",
    "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/vucongongminhtruocgio-1797943590402714201843-0-29-262-448-crop-17979436083841632585366.gif"
-  },
-  {
-   "tieu_de": "Trương Lăng Hách diện thiết kế của Phan Đăng Hoàng tại Tinh Quang Đại Thưởng",
-   "vi_sao": "Nam diễn viên Trung Quốc gây chú ý khi chọn bộ vest thuộc bộ sưu tập Tấm Cám của nhà thiết kế Việt Nam.",
-   "link": "https://tuoitre.vn/truong-lang-hach-dien-vest-hong-pha-tim-cua-phan-dang-hoang-100261222121915346.htm",
-   "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/7c20e72ca025fa926f8c15a7f62f74a2-17979160861411192289845-43-0-843-1280-crop-1797916621659345479807.jpg"
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/hoquanghieu-1797988771912623912055-28-0-653-1000-crop-17979901760521231376669.jpg"
   }
  ],
  "dang_hot": [
   {
-   "ten": "Thư Thor",
-   "vi_sao": "Trở thành tâm điểm khi đăng quang The Face Vietnam 2026 dù chỉ cao 1,48m."
+   "ten": "Trấn Thành",
+   "vi_sao": "Phim 'Thỏ ơi!!' đạt doanh thu khủng nhưng ngậm ngùi về nhì đường đua 2026."
   },
   {
-   "ten": "Hoài Lâm",
-   "vi_sao": "Được chú ý nhờ động thái ra 3 MV liên tiếp sau khi thông báo kết thúc với Ngọc Trinh."
+   "ten": "HIEUTHUHAI",
+   "vi_sao": "Vào top 25 dẫn đầu bình chọn gương mặt đẹp trai nhất thế giới của TC Candler."
   },
   {
    "ten": "Kim Nhã",
-   "vi_sao": "Được nhắc tới sau khi lên tiếng đính chính tin giả quyên góp liên quan đến căn bệnh lạ."
+   "vi_sao": "Lên tiếng về căn bệnh lạ 'ca thứ 2 thế giới' và đính chính tin đồn kêu gọi tiền."
   },
   {
-   "ten": "Bùi Công Nam",
-   "vi_sao": "Khiến người hâm mộ lo xót xa vì sự cố bị bảng đập trúng đầu do gió lớn tại sự kiện."
+   "ten": "Đỗ Cẩm Ly",
+   "vi_sao": "Chính thức lên đường chinh chiến Miss Cosmo 2026 với trang phục pháo hoa."
   },
   {
-   "ten": "Phan Đăng Hoàng",
-   "vi_sao": "Được giới mộ điệu Việt - Trung chú ý khi diễn viên Trương Lăng Hách diện thiết kế vest của anh."
+   "ten": "Kai Đinh",
+   "vi_sao": "Vào top 10 nghệ sĩ đại sứ Spotify Glow toàn cầu và xuất hiện tại Quảng trường Thời Đại."
   }
  ],
- "sap_dien_ra": [],
- "generated_at": "2026-12-23T20:37:20.899610+00:00",
- "brewed_at": "2026-12-23T00:26:22.372259+00:00"
+ "sap_dien_ra": [
+  {
+   "khi_nao": "Mùa hè 2027",
+   "su_kien": "Sự kiện đảo God Valley trong One Piece chính thức được đưa lên màn ảnh rộng",
+   "link": "https://tuoitre.vn/tat-tan-tat-nhung-dieu-fan-can-biet-ve-one-piece-god-valley-100261222171008454.htm"
+  },
+  {
+   "khi_nao": "2027",
+   "su_kien": "Đại nhạc hội Say Hi 2027 với sự góp mặt của nghệ sĩ Thành Lộc, Phương Mỹ Chi, HURRYKNG",
+   "link": "https://tuoitre.vn/nghe-si-thanh-loc-se-hat-da-co-hoai-lang-cung-phuong-my-chi-hurrykng-tai-say-hi-2027-100261222204940267.htm"
+  }
+ ],
+ "generated_at": "2026-12-24T01:23:26.572527+00:00",
+ "brewed_at": "2026-12-24T01:23:26.572527+00:00"
 }
