@@ -1,70 +1,90 @@
 {
- "tieu_diem": "Showbiz Việt sôi động với thông tin loạt mỹ nhân như Hòa Minzy, Chi Pu, Phùng Khánh Linh, Jun Vũ lọt vào danh sách Top 100 gương mặt đẹp nhất thế giới do TC Candler công bố. Bên cạnh đó, giải thưởng Làn sóng xanh 2026 vừa chính thức công bố các hạng mục đề cử với sự góp mặt của Phương Mỹ Chi, HIEUTHUHAI, GREY D và Binz. Ngoài ra, cặp đôi Hari Won và Trấn Thành cũng thu hút sự chú ý khi chia sẻ về chặng đường 10 năm hôn nhân cùng nhiều kỷ niệm đặc biệt.",
+ "tieu_diem": "Sáng nay cùng Vbiz nhâm nhi tách cà phê và cập nhật loạt thông tin giải thưởng cực hot nhé! Làn Sóng Xanh 2026 vừa công bố đề cử với sự chiếm sóng của dàn nghệ sĩ Gen Z, nhưng lại gây bất ngờ lớn khi sản phẩm của Sơn Tùng M-TP hoàn toàn vắng bóng. Trong khi đó, nhan sắc Việt tiếp tục nở hoa trên bảng xếp hạng quốc tế với 7 đại diện lọt Top 100 gương mặt đẹp nhất thế giới. Ngoài ra, không khí âm nhạc cuối năm cũng cực kỳ nhộn nhịp với đại nhạc hội HOZO và màn tháo mặt nạ đầy cảm xúc tại Ca Sĩ Mặt Nạ.",
  "tin_chinh": [
   {
-   "tieu_de": "Ca sĩ Việt vào top 10 'đẹp trai nhất thế giới'",
-   "vi_sao": "Đại diện Việt Nam vươn lên vị trí cao trong bảng xếp hạng uy tín toàn cầu của TC Candler.",
-   "link": "https://vnexpress.net/ca-si-viet-vao-top-10-dep-trai-nhat-the-gioi-5160847.html",
-   "nguon": "VnExpress",
-   "anh": "https://vcdn1-giaitri.vnecdn.net/2026/12/28/hung-huynh-jfif-1798422640-6858-1798423016.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cS9V-G6ILw8qh20wThjoCA"
-  },
-  {
-   "tieu_de": "Làn sóng xanh 17 hạng mục nhưng Come my way và Sơn Tùng M-TP không có đề cử nào",
-   "vi_sao": "Sự vắng mặt của cái tên đình đám này trong danh sách đề cử đang tạo ra nhiều bàn luận trên mạng xã hội.",
+   "tieu_de": "Làn Sóng Xanh 2026 công bố đề cử: Sơn Tùng M-TP vắng mặt gây xôn xao",
+   "vi_sao": "Giải thưởng công bố hơn 80 đề cử ở 17 hạng mục với sự càn quét của Phương Mỹ Chi, HIEUTHUHAI, GREY D. Tuy nhiên, việc 'Come my way' cùng Sơn Tùng M-TP 'trắng tay' đề cử đang là chủ đề bàn tán xôn xao nhất.",
    "link": "https://tuoitre.vn/lan-song-xanh-17-hang-muc-nhung-come-my-way-va-son-tung-m-tp-khong-co-de-cu-nao-100261226104700991.htm",
    "nguon": "Tuổi Trẻ",
    "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/26/son-tung-mtp-edit-1798261319441344158166-0-0-1152-1844-crop-1798261404782392928721.png"
   },
   {
-   "tieu_de": "Trấn Thành làm MC đêm nhạc 'Ký ức Hà Nội' có NSND Thanh Lam, Mỹ Linh",
-   "vi_sao": "Màn hội ngộ của dàn giọng hát hàng đầu cùng MC Trấn Thành hứa hẹn mang lại nhiều cảm xúc cho khán giả.",
-   "link": "https://vietnamnet.vn/tran-thanh-lam-mc-dem-nhac-ky-uc-ha-noi-co-nsnd-thanh-lam-my-linh-2589104.html",
-   "nguon": "Vietnamnet",
-   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/28/tran-thanh-lam-mc-dem-nhac-ky-uc-ha-noi-co-nsnd-thanh-lam-my-linh-362.jpeg?width=0&s=pa2yDAenJvcTqWkMlZ6NCQ"
+   "tieu_de": "7 người đẹp Việt lọt Top 100 gương mặt đẹp nhất thế giới 2026",
+   "vi_sao": "TC Candler công bố danh sách năm 2026 với sự góp mặt của 7 đại diện Việt Nam, trong đó Linh Ka xuất sắc đạt vị trí thứ 16, Hòa Minzy và một nam ca sĩ Việt sinh năm 1997 (#69) cũng có tên.",
+   "link": "https://vnexpress.net/7-nguoi-dep-viet-vao-top-dep-nhat-the-gioi-2026-5161150.html",
+   "nguon": "VnExpress",
+   "anh": "https://vcdn1-giaitri.vnecdn.net/2026/12/28/7-my-nhan-Viet-1-1798453145.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8yYWvOI1jkQN67hjECU9FA"
   },
   {
-   "tieu_de": "Diễn viên Uyên Thảo 'Trong nhà ngoài phố' làm điều bất ngờ ở tuổi U60",
-   "vi_sao": "Nữ nghệ sĩ lần đầu bước lên sàn diễn thời trang và chia sẻ về cuộc sống hiện tại.",
-   "link": "https://vietnamnet.vn/dien-vien-uyen-thao-lam-dieu-bat-ngo-o-tuoi-u60-2589078.html",
-   "nguon": "Vietnamnet",
-   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/28/dien-vien-uyen-thao-trong-nha-ngoai-pho-lam-dieu-bat-ngo-o-tuoi-u60-573.jpg?width=0&s=OwElu7Ewd5sClbwiJ--PcA"
+   "tieu_de": "Cậu Tư Lành Phạm Anh Duy lộ diện tại Ca Sĩ Mặt Nạ",
+   "vi_sao": "Dù khán giả và hội cố vấn đã 'đoán già đoán non' từ trước, màn tháo mặt nạ của Phạm Anh Duy tại chung kết 1 vẫn mang lại nhiều cảm xúc. Nam ca sĩ khẳng định muốn khán giả nhớ tới giọng hát thay vì chỉ nổi tiếng nhờ trend.",
+   "link": "https://tuoitre.vn/pham-anh-duy-lo-dien-tai-ca-si-mat-na-nguoi-xem-ru-nhau-gia-bo-bat-ngo-100261227012948023.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/26/edit-939740365298573669005622707591411915639255340n-17983073963241804466906-0-295-567-1202-crop-17983092982361790158504.jpeg"
+  },
+  {
+   "tieu_de": "Mỹ Tâm giữ chuỗi 3 năm khuấy đảo HOZO, chuẩn bị tái xuất ở Sao Nhập Ngũ",
+   "vi_sao": "'Họa mi tóc nâu' tiếp tục khiến khán giả quẩy hết nấc tại liên hoan âm nhạc HOZO, đồng thời xác nhận sẽ lần đầu tiên xuất hiện tại chương trình Sao Nhập Ngũ đầu năm mới.",
+   "link": "https://tuoitre.vn/my-tam-giu-chuoi-3-nam-lien-tiep-dien-tai-hozo-khan-gia-quay-qua-da-100261227012255511.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/27/edit-2aobormfovjvmmuripilgjcsp8firydgjqm2tvqq-1-17983082800731537710552-56-0-1146-1743-crop-17983312276041009002232.jpeg"
+  },
+  {
+   "tieu_de": "Hari Won chi hơn 200 triệu quỳ gối cầu hôn Trấn Thành ở Ai Cập",
+   "vi_sao": "Kỷ niệm mốc 10 năm gắn bó, Hari Won gây bất ngờ khi tiết lộ vụ đầu tư cầu hôn ông xã Trấn Thành trong chuyến du lịch, đồng thời khẳng định cuộc sống hôn nhân không hề màu hồng như nhiều người tưởng.",
+   "link": "https://kenh14.vn/hari-won-chi-hon-200-trieu-quy-goi-cau-hon-o-ai-cap-tran-thanh-dap-lai-dung-1-chu-215261228155820598.chn",
+   "nguon": "Kenh14",
+   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/28/iframe-17984482388411843297237-67-0-255-300-crop-17984482551571920790580.gif"
+  },
+  {
+   "tieu_de": "Jisoo (BlackPink) diện 2 thiết kế đặt may riêng của Lê Thanh Hòa",
+   "vi_sao": "Nữ thần tượng xứ Hàn thu hút mọi ánh nhìn tại đại nhạc hội SBS Gayo Daejeon 2026 khi khoác lên mình hai bộ trang phục được ê-kíp Hàn Quốc trực tiếp đặt nhà thiết kế Việt Nam thực hiện.",
+   "link": "https://tuoitre.vn/jisoo-blackpink-dien-2-thiet-ke-cua-le-thanh-hoa-100261226090827772.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/26/collage-edit-copy-1798253679975791106875-0-0-1600-2560-crop-1798253739472330754982.jpg"
+  },
+  {
+   "tieu_de": "Dangrangto vượt HIEUTHUHAI trở thành nghệ sĩ Việt được nghe nhiều nhất Spotify 2026",
+   "vi_sao": "Thế hệ rapper mới đang làm thay đổi cục diện nhạc Việt với sự bứt phá ngoạn mục trên các nền tảng streaming âm nhạc trong năm qua.",
+   "link": "https://znews.vn/rapper-thay-doi-cuc-dien-nhac-viet-post1706574.html",
+   "nguon": "Znews",
+   "anh": "https://photo.znews.vn/w660/Uploaded/qfssu/2026_12_28/tlinh_nhac_viet__2.jpg"
   }
  ],
  "dang_hot": [
   {
-   "ten": "Gemini Hùng Huỳnh",
-   "vi_sao": "Lọt top 10 gương mặt đẹp trai nhất thế giới 2026 của TC Candler."
+   "ten": "Sơn Tùng M-TP",
+   "vi_sao": "Trở thành tâm điểm thảo luận khi 'Come my way' hoàn toàn không có tên trong các hạng mục đề cử Làn Sóng Xanh 2026."
   },
   {
-   "ten": "Trấn Thành",
-   "vi_sao": "Góp mặt làm MC cho show âm nhạc lớn và thu hút sự chú ý với các hoạt động dịp lễ."
+   "ten": "Linh Ka",
+   "vi_sao": "Dẫn đầu dàn mỹ nhân Việt khi vươn lên vị trí thứ 16 trong bảng xếp hạng 100 gương mặt đẹp nhất thế giới 2026."
   },
   {
-   "ten": "Làn sóng xanh 2026",
-   "vi_sao": "Công bố danh sách đề cử với nhiều điểm nhấn và tranh luận từ cộng đồng mạng."
+   "ten": "Phạm Anh Duy",
+   "vi_sao": "Được nhắc tới nhiều sau màn lộ diện dưới mascot Cậu Tư Lành tại chung kết 1 Ca Sĩ Mặt Nạ."
   },
   {
-   "ten": "Lan Phương",
-   "vi_sao": "Thu hút sự quan tâm khi trải lòng về quan điểm tình yêu sau ly hôn."
+   "ten": "Trấn Thành - Hari Won",
+   "vi_sao": "Thu hút sự quan tâm với màn trải lòng về 10 năm hôn nhân và kỷ niệm cầu hôn độc lạ trị giá 200 triệu tại Ai Cập."
+  },
+  {
+   "ten": "Lê Thanh Hòa",
+   "vi_sao": "Được ê-kíp của Jisoo (BlackPink) tin tưởng đặt may riêng 2 bộ trang phục cho sự kiện SBS Gayo Daejeon 2026."
   }
  ],
  "sap_dien_ra": [
   {
-   "khi_nao": "01/01/2027",
-   "su_kien": "Đại nhạc hội 'Việt Nam xin chào' phát sóng trên VTV với sự góp mặt của Hòa Minzy, Đức Phúc, RHYDER.",
-   "link": "https://tuoitre.vn/dai-nhac-hoi-viet-nam-xin-chao-tren-vtv-co-hoa-minzy-duc-phuc-rhyder-100261224170323665.htm"
-  },
-  {
    "khi_nao": "08/01/2027",
-   "su_kien": "Tập phim đặc biệt 'Thám tử lừng danh Conan: Vụ án mạng số 30' chính thức ra rạp Việt Nam.",
+   "su_kien": "Tập phim đặc biệt 'Thám tử lừng danh Conan: Vụ án mạng số 30' kỷ niệm 30 năm thương hiệu chính thức ra rạp Việt Nam.",
    "link": "https://tuoitre.vn/conan-tro-lai-rap-viet-voi-tap-dac-biet-ky-niem-30-nam-100261226160516629.htm"
   },
   {
-   "khi_nao": "06/03/2027",
-   "su_kien": "Đêm nhạc 'Ký ức Hà Nội' diễn ra tại Nhà hát Hòa Bình với sự góp mặt của Thanh Lam, Mỹ Linh, Hà Trần, Ngọc Anh và MC Trấn Thành.",
-   "link": "https://vietnamnet.vn/tran-thanh-lam-mc-dem-nhac-ky-uc-ha-noi-co-nsnd-thanh-lam-my-linh-2589104.html"
+   "khi_nao": "Năm 2027",
+   "su_kien": "Phim điện ảnh 'Thề' có sự tham gia của diễn viên Lan Phương dự kiến chính thức ra mắt khán giả.",
+   "link": "https://thanhnien.vn/dien-vien-lan-phuong-gay-to-mo-185261228205451016.htm"
   }
  ],
- "generated_at": "2026-12-28T16:24:36.036112+00:00",
- "brewed_at": "2026-12-28T06:07:45.440978+00:00"
+ "generated_at": "2026-12-29T01:03:32.140200+00:00",
+ "brewed_at": "2026-12-29T01:03:32.140200+00:00"
 }
