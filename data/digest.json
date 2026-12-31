@@ -1,81 +1,97 @@
 {
- "tieu_diem": "Phim điện ảnh \"Phi vụ bông tuyết vàng\" phải rời rạp trong cảnh thua lỗ nặng khi doanh thu chưa đạt 1 tỷ đồng. Ở mảng sự kiện, các ca sĩ như Hồ Ngọc Hà, Hòa Minzy, Tóc Tiên chuẩn bị biểu diễn trong Đại nhạc hội VTV Countdown 2027. Bên cạnh đó, các ngôi sao Vbiz như Tăng Thanh Hà, Thanh Hằng gây chú ý tại triển lãm ở TP.HCM, còn nghệ sĩ Hồng Đào thu hút sự quan tâm khi chia sẻ về dự án phim mới.",
+ "tieu_diem": "Tách cà phê sáng nay tràn ngập không khí hối hả chạy show cuối năm của Vbiz khi Sơn Tùng M-TP 'rã đông', Trúc Nhân kín lịch trình. Đáng chú ý, Mỹ Tâm bất ngờ xuất hiện tại 'Sao nhập ngũ', còn Trấn Thành hào hứng ví cuộc hội ngộ dàn diva tại show Ký ức Hà Nội như một 'đại hội võ lâm'. Nhan sắc Việt cũng trúng lớn khi có tới 15 đại diện lọt top 100 gương mặt đẹp nhất thế giới 2026 của TC Candler.",
  "tin_chinh": [
   {
-   "tieu_de": "Sơn Tùng M-TP vắng mặt hoàn toàn ở các đề cử Làn sóng xanh lần thứ 29",
-   "vi_sao": "Sự vắng mặt của ca khúc 'Come my way' và Sơn Tùng M-TP tại cả 17 hạng mục giải thưởng đang là chủ đề bàn tán sôi nổi trên mạng xã hội.",
-   "link": "https://tuoitre.vn/lan-song-xanh-17-hang-muc-nhung-come-my-way-va-son-tung-m-tp-khong-co-de-cu-nao-100261226104700991.htm",
-   "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/26/son-tung-mtp-edit-1798261319441344158166-0-0-1152-1844-crop-1798261404782392928721.png"
-  },
-  {
-   "tieu_de": "Sở Văn hóa TPHCM nêu lý do phim giang hồ mạng của nhiều nghệ sĩ bị gỡ bỏ",
-   "vi_sao": "Cơ quan chức năng giải thích việc gỡ phim đến từ ý thức tự rà soát của nghệ sĩ kết hợp cùng công tác giám sát, rà quét thường xuyên.",
-   "link": "https://kenh14.vn/so-van-hoa-neu-ly-do-phim-giang-ho-cua-viet-huong-nam-thu-boc-hoi-215261230073932543.chn",
-   "nguon": "Kenh14",
-   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/30/namthu-1797388131301993810897-1798591093021822639940-21-0-477-730-crop-1798591126737408784154.jpg"
-  },
-  {
-   "tieu_de": "15 nghệ sĩ Việt lọt top 100 gương mặt đẹp nhất thế giới năm 2026",
-   "vi_sao": "Bảng xếp hạng của TC Candler ghi nhận Gemini Hùng Huỳnh xuất sắc lọt top 10 nam và Linh Ka vươn lên vị trí thứ 16 bảng nữ.",
-   "link": "https://tuoitre.vn/100-guong-mat-dep-nhat-the-gioi-goi-ten-15-my-nam-va-my-nu-viet-nam-100261229081411278.htm",
-   "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/top100-17985061264801489672223-0-21-600-981-crop-17985067691031014213202.jpg"
-  },
-  {
-   "tieu_de": "Khả Ngân và Nhan Phúc Vinh đón con gái đầu lòng",
-   "vi_sao": "Cặp đôi màn ảnh được yêu thích chính thức chào đón thiên thần nhỏ sau màn cầu hôn nhận được nhiều sự chú ý hồi tháng 8.",
-   "link": "https://dantri.com.vn/giai-tri/cuoc-song-cua-kha-ngan-va-nhan-phuc-vinh-sau-man-cau-hon-gay-sot-20261229115111034.htm",
-   "nguon": "Dân Trí",
-   "anh": "https://cdnphoto.dantri.com.vn/XWXtcTd63mW9NVoeWxoJufUo37I=/2026/12/29/nhanphucvinh19-1798517587291.jpg"
-  },
-  {
-   "tieu_de": "Mỹ Tâm lần đầu tham gia Sao nhập ngũ đầu năm mới",
-   "vi_sao": "Nữ ca sĩ sẽ xuất hiện trong không gian 'siêu doanh trại' cùng các hoạt động trải nghiệm đặc biệt và đại nhạc hội hùng tráng.",
+   "tieu_de": "Mỹ Tâm bất ngờ xuất hiện ở 'Sao nhập ngũ' dịp đầu năm mới",
+   "vi_sao": "Họa mi tóc nâu lần đầu tham gia chương trình với mô hình 'siêu doanh trại' cùng đại nhạc hội hùng tráng.",
    "link": "https://tuoitre.vn/my-tam-lan-dau-den-sao-nhap-ngu-co-ca-sieu-doanh-trai-khi-tai-vo-dac-cong-dau-nam-moi-100261228154108758.htm",
    "nguon": "Tuổi Trẻ",
    "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/28/928406719117985067116449459184763454627324n-1798446614376463356968-173-349-997-1668-crop-1798447155832510733971.png"
   },
   {
-   "tieu_de": "Á hậu Lâm Bích Tuyền lên tiếng về cảnh nóng với Trần Bảo Sơn",
-   "vi_sao": "Lần đầu chạm ngõ điện ảnh với vai nữ chính trong 'Trên con đường mới', người đẹp thừa nhận từng e ngại cảnh nhạy cảm ảnh hưởng đến hình ảnh cá nhân.",
-   "link": "https://thanhnien.vn/a-hau-viet-len-tieng-ve-canh-nong-tao-bao-trong-phim-dien-anh-dau-tay-185261230092457026.htm",
-   "nguon": "Thanh Niên",
-   "anh": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/30/066tren-con-duong-moi-foto-kiengcan-stu-17985965243241439596333-438-0-1855-2267-crop-17985969467591954015610.jpeg"
+   "tieu_de": "Trúc Nhân kín lịch, Sơn Tùng M-TP 'rã đông' mùa chạy show cuối năm",
+   "vi_sao": "Dàn sao đình đám Vbiz liên tục phủ sóng các sự kiện âm nhạc hoành tráng từ Bắc vào Nam những ngày cuối năm 2026.",
+   "link": "https://tuoitre.vn/mua-chay-show-cuoi-nam-cua-sao-viet-truc-nhan-kin-lich-son-tung-m-tp-ra-dong-100261230122854765.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/st-1798608124219114890093-86-0-1110-1638-crop-17986084032081751247296.png"
   },
   {
-   "tieu_de": "Phạm Anh Duy tháo mặt nạ Cậu Tư Lành tại Ca sĩ mặt nạ",
-   "vi_sao": "Màn lộ diện tại vòng chung kết 1 khiến khán giả thích thú rủ nhau 'giả bộ bất ngờ' vì nhiều người đã đoán trúng từ trước.",
-   "link": "https://tuoitre.vn/pham-anh-duy-lo-dien-tai-ca-si-mat-na-nguoi-xem-ru-nhau-gia-bo-bat-ngo-100261227012948023.htm",
+   "tieu_de": "15 nghệ sĩ Việt Nam lọt top 100 gương mặt đẹp nhất thế giới 2026",
+   "vi_sao": "Bảng xếp hạng của TC Candler ghi nhận Gemini Hùng Huỳnh đứng top 10 nam và Linh Ka đứng hạng 16 nữ.",
+   "link": "https://tuoitre.vn/100-guong-mat-dep-nhat-the-gioi-goi-ten-15-my-nam-va-my-nu-viet-nam-100261229081411278.htm",
    "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/26/edit-939740365298573669005622707591411915639255340n-17983073963241804466906-0-295-567-1202-crop-17983092982361790158504.jpeg"
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/top100-17985061264801489672223-0-21-600-981-crop-17985067691031014213202.jpg"
+  },
+  {
+   "tieu_de": "Trấn Thành ví cuộc hội ngộ dàn diva là 'đại hội võ lâm'",
+   "vi_sao": "Nam MC nhận lời cầm trịch show Ký ức Hà Nội vì hào hứng trước màn đứng chung sân khấu của Thanh Lam, Mỹ Linh, Hà Trần và Ngọc Anh.",
+   "link": "https://tuoitre.vn/tran-thanh-goi-cuoc-hoi-ngo-giua-thanh-lam-my-linh-ha-tran-va-ngoc-anh-la-dai-hoi-vo-lam-100261228091618446.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/28/beautyplus-collage-2026-12-28t020105-1798423274110921307538-171-0-768-955-crop-1798424014420677027380.png"
+  },
+  {
+   "tieu_de": "Trang Pháp diễn đại nhạc hội năm mới tại Trung Quốc",
+   "vi_sao": "Nữ ca sĩ tiếp bước Chi Pu tham gia sự kiện chào năm mới hoành tráng cùng các ngôi sao Hoa ngữ như Trương Lăng Hách, Cúc Tịnh Y.",
+   "link": "https://tuoitre.vn/trang-phap-dien-dai-nhac-hoi-nam-moi-co-truong-lang-hach-thua-loi-cuc-tinh-y-cung-loat-sao-hoa-ngu-100261230164416294.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/88531139016650140849963971874876023966113650n-17986236167891718856582-154-108-943-1370-crop-17986236255951183276684.jpg"
+  },
+  {
+   "tieu_de": "Cẩm Ly - Minh Tuyết khiến khán giả phòng trà ho reo nồng nhiệt",
+   "vi_sao": "Đêm nhạc 'Tình đắng' tại TP.HCM đánh dấu màn tái hợp đầy cảm xúc của hai chị em ca sĩ tên tuổi.",
+   "link": "https://tuoitre.vn/cam-ly-minh-tuyet-hoi-ngo-o-phong-tra-tphcm-khan-gia-sap-tat-tieng-vi-ho-reo-qua-sung-100261230131144393.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/93825138822493110859384376250914253173510555npng-17986103853321634022778-97-0-1377-2048-crop-17986106529151638245338.jpeg"
+  },
+  {
+   "tieu_de": "Phim Việt 'Huyết thống' gặp khó khi đối đầu Avengers: Doomsday",
+   "vi_sao": "Bom tấn nhà Marvel thống trị phòng vé Việt cuối năm 2026, gây không ít sức ép cho tác phẩm điện ảnh nội địa.",
+   "link": "https://tuoitre.vn/ket-cuc-cua-phim-viet-dam-doi-dau-avengers-doomsday-100261227215636309.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/27/95833657023066755767323154475040215327907629n-17983829571611325003832-64-0-1024-1536-crop-1798383343853234408432.jpg"
+  },
+  {
+   "tieu_de": "Phạm Anh Duy hụt hẫng khi dừng chân ở top 4 Ca sĩ mặt nạ",
+   "vi_sao": "Nam ca sĩ chia sẻ sự tiếc nuối khi không thể chạm tay vào chiếc cúp Quán quân như mục tiêu ban đầu.",
+   "link": "https://znews.vn/pham-anh-duy-bi-loai-khoi-ca-si-mat-na-buon-hut-hang-post1707084.html",
+   "nguon": "Znews",
+   "anh": "https://photo.znews.vn/w660/Uploaded/wpdhnwhnw/2026_12_30/939740365_29857366900562270_7591411915639255340_n.jpg"
   }
  ],
  "dang_hot": [
   {
+   "ten": "Mỹ Tâm",
+   "vi_sao": "Thu hút sự chú ý lớn khi lần đầu tiên xác nhận tham gia chương trình 'Sao nhập ngũ'."
+  },
+  {
    "ten": "Sơn Tùng M-TP",
-   "vi_sao": "Trở thành tâm điểm thảo luận khi không xuất hiện trong bất kỳ đề cử nào của Làn sóng xanh thứ 29."
+   "vi_sao": "Được réo tên liên tục trong mùa 'rã đông' chạy show đại nhạc hội dịp cuối năm."
   },
   {
    "ten": "Gemini Hùng Huỳnh",
-   "vi_sao": "Gây sốt khi đạt vị trí thứ 10 trong danh sách 100 gương mặt đẹp nhất thế giới 2026."
+   "vi_sao": "Gây bất ngờ khi xuất sắc lọt top 10 gương mặt đẹp nhất thế giới 2026 của TC Candler."
   },
   {
-   "ten": "Phim giang hồ mạng",
-   "vi_sao": "Được chú ý sau giải trình chính thức từ Sở Văn hóa TPHCM về nguyên nhân gỡ bỏ hàng loạt dự án."
+   "ten": "Trang Pháp",
+   "vi_sao": "Góp mặt trong đại nhạc hội chào năm mới đình đám quy tụ dàn sao C-biz."
   },
   {
    "ten": "Phạm Anh Duy",
-   "vi_sao": "Lộ diện sau lớp áo mascot Cậu Tư Lành ở top 4 cuộc thi Ca sĩ mặt nạ."
+   "vi_sao": "Trở thành tâm điểm bàn luận sau khi lột mặt nạ Cậu Tư Lành tại top 4 Ca sĩ mặt nạ."
   }
  ],
  "sap_dien_ra": [
   {
-   "khi_nao": "08/01/2027",
-   "su_kien": "Khởi chiếu tập phim đặc biệt 'Thám tử lừng danh Conan: Vụ án mạng số 30' tại các rạp Việt Nam.",
-   "link": "https://tuoitre.vn/conan-tro-lai-rap-viet-voi-tap-dac-biet-ky-niem-30-nam-100261226160516629.htm"
+   "khi_nao": "0h ngày 1/1/2027",
+   "su_kien": "Bắn pháo hoa đón năm mới 2027 miễn phí tại nhiều địa điểm ở Hà Nội và TP.HCM.",
+   "link": "https://dantri.com.vn/giai-tri/cac-diem-ban-phao-hoa-don-nam-moi-2027-tai-ha-noi-va-tphcm-20261230155528177.htm"
+  },
+  {
+   "khi_nao": "1/1/2027",
+   "su_kien": "Kênh THVL4 chính thức ngừng hoạt động và phim 'Vợ tôi là số 1' ngưng phát sóng sau 15 năm.",
+   "link": "https://tuoitre.vn/vo-toi-la-so-1-ngung-phat-song-kenh-thvl4-ngung-hoat-dong-100261230181721103.htm"
   }
  ],
- "generated_at": "2026-12-30T19:27:00.638840+00:00",
- "brewed_at": "2026-12-30T03:28:46.095225+00:00"
+ "generated_at": "2026-12-31T01:00:37.987760+00:00",
+ "brewed_at": "2026-12-31T01:00:37.987760+00:00"
 }
