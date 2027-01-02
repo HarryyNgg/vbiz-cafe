@@ -1,61 +1,90 @@
 {
- "tieu_diem": "Showbiz Việt ngày đầu năm 2027 sôi động với loạt khoảnh khắc du lịch và đón năm mới bên người thương của dàn nghệ sĩ như Tăng Thanh Hà, Khả Ngân, Nhan Phúc Vinh, NSND Thanh Lam. Đáng chú ý, diễn viên Quỳnh Lý đã chính thức cầu hôn người mẫu Tú Hảo tại Nhật Bản. Bên cạnh đó, phim 'Trên con đường mới' do Trần Bảo Sơn thực hiện bất ngờ rút khỏi rạp vào ngày công chiếu đầu tiên.",
+ "tieu_diem": "Tách cà phê sáng nay ngập tràn hỷ sự lẫn những bước chuyển sôi động của Vbiz đầu năm 2027. Điểm nhấn bất ngờ nhất là cặp đôi Huỳnh Phương - Khả Như chính thức công khai tình cảm và xác nhận đã có con đầu lòng sau 4 năm kín tiếng. Bên cạnh đó, dàn sao Việt như Trang Pháp, Cẩm Ly và Minh Tuyết liên tục bùng nổ trên các sân khấu âm nhạc lớn trong và ngoài nước. Điện ảnh Việt cũng đón tin vui khi chính thức vươn lên vị trí thứ 2 thị trường phòng vé Đông Nam Á.",
  "tin_chinh": [
   {
-   "tieu_de": "Quân A.P và Lê Khanh tung ảnh cưới ở Châu Âu, công bố ngày tổ chức hôn lễ",
-   "vi_sao": "Mở bát năm mới 2027 bằng tin hỷ sự cực hot từ cặp đôi khiến fan đứng ngồi không yên.",
-   "link": "https://kenh14.vn/hy-su-mo-bat-2027-quan-ap-va-le-khanh-tung-tron-bo-anh-cuoi-sieu-xin-o-chau-au-215270101004019182.chn",
-   "nguon": "Kenh14",
-   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/31/anh-man-hinh-2027-01-01-luc-001752-17987386850341285083333-0-0-753-1204-crop-1798738708215603573578.png"
+   "tieu_de": "Huỳnh Phương và Khả Như chính thức công khai có con đầu lòng",
+   "vi_sao": "Sau 4 năm giữ kín chuyện tình cảm trước truyền thông, cặp đôi cuối cùng đã xác nhận mối quan hệ và niềm vui đón con đầu lòng.",
+   "link": "https://vietnamnet.vn/huynh-phuong-va-my-nhan-tram-ty-kha-nhu-4-nam-kin-tieng-den-co-con-dau-long-2590594.html",
+   "nguon": "Vietnamnet",
+   "anh": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2027/1/2/1798775385901-1491956690398542899-2995255404741321750-ffb8e8df038b447f558bfec575ab77d4-185.jpg?width=0&s=SAIKJqT8v4H0qe0L2FkyNQ"
   },
   {
-   "tieu_de": "Clip Khả Ngân đau vật vã sinh con, Nhan Phúc Vinh nói: 'Có những hy sinh của vợ mà đàn ông cần bên cạnh làm điểm tựa'",
-   "vi_sao": "Khoảnh khắc ngọt ngào và đầy xúc động của cặp đôi trong ngày đầu năm nhận được nhiều sự quan tâm.",
-   "link": "https://kenh14.vn/clip-kha-ngan-dau-vat-va-sinh-con-nhan-phuc-vinh-noi-co-nhung-hy-sinh-cua-vo-ma-dan-ong-can-ben-canh-lam-diem-tua-215270101001349689.chn",
-   "nguon": "Kenh14",
-   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/31/avatar1798737110205-17987371104691629501930.gif"
-  },
-  {
-   "tieu_de": "Sơn Tùng M-TP, Chi Pu khuấy đảo đêm countdown đón 2027 ở Hà Nội",
-   "vi_sao": "Hai tên tuổi đình đám mang lại những màn trình diễn bùng nổ trong thời khắc chuyển giao năm mới.",
-   "link": "https://dantri.com.vn/dt360/son-tung-m-tp-chi-pu-khuay-dao-dem-countdown-don-2027-o-ha-noi-20270101043020153.htm",
-   "nguon": "Dân Trí",
-   "anh": "https://cdnphoto.dantri.com.vn/VntnRUEpfJA5tSbHMfXxz9Tsh3M=/2027/01/01/179874485919921305391328634011465053029869878909236cc1c2b9f01d4952b062368e1f181dba6-1798752416502.jpg"
-  },
-  {
-   "tieu_de": "Hồng Phượng nói gì về thông tin bị đoàn lô tô Hương Nam hủy show?",
-   "vi_sao": "Câu trả lời thẳng thắn từ ca sĩ Hồng Phượng trước những đồn đoán quanh đêm diễn cuối năm.",
-   "link": "https://tuoitre.vn/hong-phuong-noi-gi-ve-thong-tin-bi-doan-lo-to-huong-nam-huy-show-10026122911154647.htm",
+   "tieu_de": "Trang Pháp đứng chung sân khấu đại nhạc hội Trung Quốc cùng dàn sao Hoa ngữ",
+   "vi_sao": "Sau Chi Pu, Trang Pháp là nghệ sĩ Việt thứ hai xuất hiện biểu diễn tại đại nhạc hội đón năm mới quy tụ Trương Lăng Hách, Cúc Tịnh Y.",
+   "link": "https://tuoitre.vn/trang-phap-dien-dai-nhac-hoi-nam-moi-co-truong-lang-hach-thua-loi-cuc-tinh-y-cung-loat-sao-hoa-ngu-100261230164416294.htm",
    "nguon": "Tuổi Trẻ",
-   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/423078250089939300048n-2-1798517626209995551206-24-0-806-1251-crop-1798517758967411171371-0-144-692-1251-crop-179852345111596-0-5-689-1107-crop-1798523499180826322520.jpg"
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/88531139016650140849963971874876023966113650n-17986236167891718856582-154-108-943-1370-crop-17986236255951183276684.jpg"
   },
   {
-   "tieu_de": "Phim của Trần Bảo Sơn 'tháo chạy'",
-   "vi_sao": "Thông tin bất ngờ về việc điều chỉnh lịch khởi chiếu ngay sau khi phim ra mắt báo giới.",
-   "link": "https://znews.vn/phim-cua-tran-bao-son-thao-chay-post1707386.html",
-   "nguon": "Znews",
-   "anh": "https://photo.znews.vn/w660/Uploaded/rohunaa/2027_01_01/964603196_29888322204114060_3189800404877613481_n_1.jpg"
+   "tieu_de": "Cẩm Ly và Minh Tuyết tái hợp khiến khán giả phòng trà hò reo 'sắp tắt tiếng'",
+   "vi_sao": "Đêm nhạc 'Tình đắng' đánh dấu màn đứng chung sân khấu của hai chị em tại TP.HCM, thu hút hàng nghìn lượt tương tác ủng hộ.",
+   "link": "https://tuoitre.vn/cam-ly-minh-tuyet-hoi-ngo-o-phong-tra-tphcm-khan-gia-sap-tat-tieng-vi-ho-reo-qua-sung-100261230131144393.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/93825138822493110859384376250914253173510555npng-17986103853321634022778-97-0-1377-2048-crop-17986106529151638245338.jpeg"
+  },
+  {
+   "tieu_de": "Phòng vé Việt Nam bứt phá lên vị trí thứ 2 Đông Nam Á trong năm 2026",
+   "vi_sao": "Thị trường điện ảnh Việt đã chính thức vượt qua Thái Lan và chỉ xếp sau Indonesia sau một năm hoạt động vô cùng sôi động.",
+   "link": "https://tuoitre.vn/nam-2026-thi-truong-phong-ve-viet-nam-xep-thu-2-dong-nam-a-100261230142757832.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/anh-man-hinh-2026-12-30-luc-141107-17986146759371250655815-0-37-1086-1775-crop-17986160737892146235942.png"
+  },
+  {
+   "tieu_de": "Hé lộ không gian bên trong cơ ngơi 60 tỷ của Trấn Thành ngày đầu năm",
+   "vi_sao": "Hình ảnh do hội bạn thân chia sẻ đã tiết lộ không gian sống hoành tráng của Trấn Thành và Hari Won nhân dịp năm mới.",
+   "link": "https://kenh14.vn/ben-trong-co-ngoi-60-ty-cua-tran-thanh-khi-don-nam-moi-215270101194000077.chn",
+   "nguon": "Kenh14",
+   "anh": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2027/1/1/avatar1798807104264-1798807104669440304392.png"
+  },
+  {
+   "tieu_de": "Steven Nguyễn lên tiếng khi đứt chuỗi phim trăm tỷ vì 2 thất bại liên tiếp",
+   "vi_sao": "Doanh thu không như kỳ vọng của 'Phi vụ bông tuyết vàng' và 'Bắt cá 3 tay' đặt ra dấu hỏi lớn về phong độ của nam diễn viên.",
+   "link": "https://tuoitre.vn/lien-tiep-co-2-phim-tham-bai-phong-ve-steven-nguyen-noi-gi-100261230191119924.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/img5967-1798632540731498637752-391-323-1066-1403-crop-1798632594591884362176.jpg"
+  },
+  {
+   "tieu_de": "Bùi Công Nam 'mở bát' Vbiz với ca khúc 'Thuyền xuân'",
+   "vi_sao": "Sản phẩm mới của nam nhạc sĩ vừa ra mắt đã được khán giả khen ngợi, hứa hẹn thành nhạc xuân lẫn nhạc cưới hot nhất năm 2027.",
+   "link": "https://tuoitre.vn/bui-cong-nam-mo-bat-voi-thuyen-xuan-khong-chi-nhac-tet-con-la-nhac-cuoi-2027-100261230103510254.htm",
+   "nguon": "Tuổi Trẻ",
+   "anh": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/bui-cong-nam-1798604185317745347974-83-0-1542-2334-crop-1798604257818498098084.png"
   }
  ],
  "dang_hot": [
   {
-   "ten": "Quân A.P",
-   "vi_sao": "Công bố ảnh cưới và chuẩn bị tổ chức hôn lễ đầu năm 2027."
-  },
-  {
-   "ten": "Khả Ngân - Nhan Phúc Vinh",
-   "vi_sao": "Gây sốt với khoảnh khắc tình tứ và câu chuyện gia đình ngày đầu năm."
+   "ten": "Huỳnh Phương - Khả Như",
+   "vi_sao": "Công khai chuyện tình cảm và xác nhận đã có con đầu lòng sau 4 năm giữ bí mật."
   },
   {
    "ten": "Trang Pháp",
-   "vi_sao": "Tỏa sáng rực rỡ tại đại nhạc hội countdown ở Trung Quốc."
+   "vi_sao": "Gây chú ý khi biểu diễn tại đại nhạc hội năm mới Trung Quốc cùng nhiều sao Hoa ngữ."
   },
   {
-   "ten": "Sơn Tùng M-TP",
-   "vi_sao": "Khuấy đảo sân khấu countdown Hà Nội với màn xuất hiện độc đáo."
+   "ten": "Park Bo Young",
+   "vi_sao": "Trở thành tâm điểm mạng xã hội khi bị Dispatch khui tin hẹn hò mỹ nam kém 4 tuổi."
+  },
+  {
+   "ten": "Steven Nguyễn",
+   "vi_sao": "Được bàn luận nhiều sau phản hồi về việc liên tiếp có 2 phim thất thu phòng vé."
+  },
+  {
+   "ten": "Bùi Công Nam",
+   "vi_sao": "Được khán giả nhắc đến nhiều nhờ ca khúc vừa ra mắt 'Thuyền xuân'."
   }
  ],
- "sap_dien_ra": [],
- "generated_at": "2027-01-01T20:49:48.328850+00:00",
- "brewed_at": "2027-01-01T03:44:59.293924+00:00"
+ "sap_dien_ra": [
+  {
+   "khi_nao": "Tháng 1/2027",
+   "su_kien": "Loạt 5 phim Việt chính thức ra rạp mở màn phòng vé đầu năm 2027",
+   "link": "https://tuoitre.vn/5-phim-viet-mo-bat-phong-ve-dau-nam-2027-100261230234029479.htm"
+  },
+  {
+   "khi_nao": "05/01/2027",
+   "su_kien": "Anime Chiikawa chính thức trở lại phát sóng tập mới",
+   "link": "https://tuoitre.vn/anime-chiikawa-sap-tro-lai-nhom-ban-chiikawa-don-nam-moi-100261231180658806.htm"
+  }
+ ],
+ "generated_at": "2027-01-02T01:57:36.620506+00:00",
+ "brewed_at": "2027-01-02T01:57:36.620506+00:00"
 }
